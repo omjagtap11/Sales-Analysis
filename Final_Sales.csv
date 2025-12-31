@@ -1,0 +1,751 @@
+Order_ID,Order_Date,Customer_Name,Region,Category,Sub_Category,Product_Name,Quantity,Sales,Profit,Profit_status,Month,Year,Month_Name
+10001,01/01/2023,Customer_103,South,Technology,Phones,Product_83,5,1080.49,228.93,Profit,1,2023,Jan
+10002,01/01/2023,Customer_131,South,Technology,Accessories,Product_53,8,2404.39,80.51,Profit,1,2023,Jan
+10003,02/01/2023,Customer_58,South,Office Supplies,Paper,Product_89,5,1219.23,-33.25,Loss,1,2023,Jan
+10004,03/01/2023,Customer_108,East,Furniture,Bookcases,Product_64,3,3136.89,-138.66,Loss,1,2023,Jan
+10005,04/01/2023,Customer_18,West,Furniture,Bookcases,Product_89,9,4327.71,744.9,Profit,1,2023,Jan
+10006,05/01/2023,Customer_84,West,Office Supplies,Paper,Product_60,2,2050,-191.91,Loss,1,2023,Jan
+10007,06/01/2023,Customer_50,West,Technology,Phones,Product_4,1,4199.34,-128.73,Loss,1,2023,Jan
+10008,07/01/2023,Customer_146,South,Office Supplies,Paper,Product_44,6,2696.33,320.01,Profit,1,2023,Jan
+10009,08/01/2023,Customer_40,North,Office Supplies,Paper,Product_80,8,4495.17,625.55,Profit,1,2023,Jan
+10010,09/01/2023,Customer_124,North,Furniture,Tables,Product_41,9,2790.52,375.88,Profit,1,2023,Jan
+10011,10/01/2023,Customer_88,North,Furniture,Bookcases,Product_8,9,993.28,-93.12,Loss,1,2023,Jan
+10012,11/01/2023,Customer_33,East,Technology,Accessories,Product_5,3,1154.44,213.04,Profit,1,2023,Jan
+10013,12/01/2023,Customer_72,West,Office Supplies,Storage,Product_34,9,3325.17,884.44,Profit,1,2023,Jan
+10014,13/01/2023,Customer_104,South,Furniture,Bookcases,Product_91,3,1692.72,50.91,Profit,1,2023,Jan
+10015,14/01/2023,Customer_1,North,Technology,Phones,Product_90,3,2038.05,588.35,Profit,1,2023,Jan
+10016,15/01/2023,Customer_63,West,Technology,Accessories,Product_52,3,1429.13,-119.8,Loss,1,2023,Jan
+10017,16/01/2023,Customer_13,West,Furniture,Tables,Product_71,4,868.79,123.17,Profit,1,2023,Jan
+10018,17/01/2023,Customer_134,West,Technology,Accessories,Product_28,9,973.86,264.77,Profit,1,2023,Jan
+10019,18/01/2023,Customer_129,North,Office Supplies,Paper,Product_27,9,2788.84,621.84,Profit,1,2023,Jan
+10020,19/01/2023,Customer_137,South,Office Supplies,Binders,Product_37,7,4126.47,1008.06,Profit,1,2023,Jan
+10021,20/01/2023,Customer_96,West,Furniture,Bookcases,Product_52,6,1493.18,-3.51,Loss,1,2023,Jan
+10022,21/01/2023,Customer_130,East,Furniture,Tables,Product_56,7,4864.55,1386.29,Profit,1,2023,Jan
+10023,22/01/2023,Customer_87,North,Furniture,Bookcases,Product_96,6,3125.91,315.94,Profit,1,2023,Jan
+10024,23/01/2023,Customer_68,East,Furniture,Chairs,Product_75,6,1349.9,-56.75,Loss,1,2023,Jan
+10025,24/01/2023,Customer_98,South,Technology,Phones,Product_86,4,3695.44,174.1,Profit,1,2023,Jan
+10026,25/01/2023,Customer_93,East,Technology,Accessories,Product_20,6,633.39,148.29,Profit,1,2023,Jan
+10027,26/01/2023,Customer_96,East,Technology,Accessories,Product_52,4,3613.52,808.71,Profit,1,2023,Jan
+10028,27/01/2023,Customer_129,East,Furniture,Chairs,Product_92,8,2108.35,225.81,Profit,1,2023,Jan
+10029,28/01/2023,Customer_7,West,Furniture,Chairs,Product_16,3,1203.54,140.31,Profit,1,2023,Jan
+10030,29/01/2023,Customer_48,South,Office Supplies,Binders,Product_12,1,2679.85,11.61,Profit,1,2023,Jan
+10031,30/01/2023,Customer_99,East,Furniture,Chairs,Product_48,9,4436.65,-108.77,Loss,1,2023,Jan
+10032,31/01/2023,Customer_104,West,Technology,Laptops,Product_99,1,3943.4,618.38,Profit,1,2023,Jan
+10033,01/02/2023,Customer_54,East,Office Supplies,Binders,Product_80,2,3384.81,-331.63,Loss,2,2023,Feb
+10034,02/02/2023,Customer_48,West,Furniture,Chairs,Product_8,5,1044.44,-96.89,Loss,2,2023,Feb
+10035,03/02/2023,Customer_119,South,Technology,Accessories,Product_30,3,3356.54,427.37,Profit,2,2023,Feb
+10036,04/02/2023,Customer_21,South,Office Supplies,Paper,Product_97,2,2086.87,535.95,Profit,2,2023,Feb
+10037,05/02/2023,Customer_4,East,Technology,Phones,Product_64,3,1137.17,214.9,Profit,2,2023,Feb
+10038,06/02/2023,Customer_6,East,Furniture,Chairs,Product_37,5,4973.84,437.59,Profit,2,2023,Feb
+10039,07/02/2023,Customer_116,East,Furniture,Chairs,Product_85,1,2853.27,367.83,Profit,2,2023,Feb
+10040,08/02/2023,Customer_54,South,Technology,Phones,Product_67,9,1721.23,-55.43,Loss,2,2023,Feb
+10041,08/02/2023,Customer_127,East,Office Supplies,Paper,Product_2,2,3152.03,933.07,Profit,2,2023,Feb
+10042,09/02/2023,Customer_39,North,Office Supplies,Binders,Product_42,6,4273.62,-193.81,Loss,2,2023,Feb
+10043,10/02/2023,Customer_57,West,Technology,Laptops,Product_45,7,4088.54,1009.17,Profit,2,2023,Feb
+10044,11/02/2023,Customer_143,West,Furniture,Tables,Product_98,7,4019.8,1029.08,Profit,2,2023,Feb
+10045,12/02/2023,Customer_58,South,Office Supplies,Storage,Product_86,6,3425.73,107.09,Profit,2,2023,Feb
+10046,13/02/2023,Customer_8,North,Furniture,Tables,Product_60,5,4148.48,182.85,Profit,2,2023,Feb
+10047,14/02/2023,Customer_94,East,Furniture,Bookcases,Product_99,4,609.67,-48.36,Loss,2,2023,Feb
+10048,15/02/2023,Customer_145,West,Technology,Phones,Product_63,3,4853.78,902.02,Profit,2,2023,Feb
+10049,16/02/2023,Customer_62,East,Technology,Laptops,Product_9,5,576.59,-51.81,Loss,2,2023,Feb
+10050,17/02/2023,Customer_96,South,Furniture,Chairs,Product_48,2,1031.81,-38.62,Loss,2,2023,Feb
+10051,18/02/2023,Customer_69,South,Furniture,Chairs,Product_93,7,1543.68,435.23,Profit,2,2023,Feb
+10052,19/02/2023,Customer_86,North,Technology,Accessories,Product_29,5,1389.11,58.88,Profit,2,2023,Feb
+10053,20/02/2023,Customer_144,South,Office Supplies,Binders,Product_90,4,651.95,16.02,Profit,2,2023,Feb
+10054,21/02/2023,Customer_23,South,Furniture,Bookcases,Product_10,5,1862.26,159.91,Profit,2,2023,Feb
+10055,22/02/2023,Customer_96,North,Office Supplies,Binders,Product_69,3,4456.07,19.42,Profit,2,2023,Feb
+10056,23/02/2023,Customer_140,South,Furniture,Bookcases,Product_35,4,4732.41,1168.34,Profit,2,2023,Feb
+10057,24/02/2023,Customer_65,North,Furniture,Chairs,Product_40,3,4093.78,934.43,Profit,2,2023,Feb
+10058,25/02/2023,Customer_35,East,Office Supplies,Storage,Product_81,2,1139.8,-82.36,Loss,2,2023,Feb
+10059,26/02/2023,Customer_115,North,Office Supplies,Binders,Product_7,2,4255.4,-385.93,Loss,2,2023,Feb
+10060,27/02/2023,Customer_21,North,Office Supplies,Binders,Product_36,8,1872.02,514.17,Profit,2,2023,Feb
+10061,28/02/2023,Customer_99,West,Office Supplies,Binders,Product_36,1,3802.95,847.05,Profit,2,2023,Feb
+10062,01/03/2023,Customer_12,North,Office Supplies,Binders,Product_55,5,3926.78,142.63,Profit,3,2023,Mar
+10063,02/03/2023,Customer_113,South,Furniture,Bookcases,Product_84,1,3821.81,-224.53,Loss,3,2023,Mar
+10064,03/03/2023,Customer_140,North,Furniture,Tables,Product_19,4,1628.65,-97.73,Loss,3,2023,Mar
+10065,04/03/2023,Customer_83,South,Furniture,Bookcases,Product_16,4,4792.64,818.14,Profit,3,2023,Mar
+10066,05/03/2023,Customer_53,East,Furniture,Chairs,Product_16,5,1607.41,50.58,Profit,3,2023,Mar
+10067,06/03/2023,Customer_142,East,Furniture,Bookcases,Product_5,7,637.79,62.36,Profit,3,2023,Mar
+10068,07/03/2023,Customer_74,South,Technology,Accessories,Product_17,9,2820.4,514.25,Profit,3,2023,Mar
+10069,08/03/2023,Customer_27,South,Furniture,Tables,Product_66,9,603.71,108.9,Profit,3,2023,Mar
+10070,09/03/2023,Customer_86,West,Furniture,Chairs,Product_17,1,607.22,178.92,Profit,3,2023,Mar
+10071,10/03/2023,Customer_19,North,Technology,Accessories,Product_54,6,4932.81,993.23,Profit,3,2023,Mar
+10072,11/03/2023,Customer_141,South,Technology,Accessories,Product_92,3,1393.88,44.74,Profit,3,2023,Mar
+10073,12/03/2023,Customer_1,East,Office Supplies,Paper,Product_77,9,3756.67,777.17,Profit,3,2023,Mar
+10074,13/03/2023,Customer_117,South,Office Supplies,Binders,Product_58,8,1999.38,28.56,Profit,3,2023,Mar
+10075,14/03/2023,Customer_147,West,Furniture,Chairs,Product_57,6,407.17,104.42,Profit,3,2023,Mar
+10076,15/03/2023,Customer_117,South,Office Supplies,Storage,Product_3,1,3221.11,574.32,Profit,3,2023,Mar
+10077,16/03/2023,Customer_102,West,Technology,Phones,Product_24,8,4593.22,1302.09,Profit,3,2023,Mar
+10078,17/03/2023,Customer_28,West,Furniture,Tables,Product_41,2,1102.98,94.28,Profit,3,2023,Mar
+10079,18/03/2023,Customer_141,South,Technology,Laptops,Product_35,5,355.12,4.23,Profit,3,2023,Mar
+10080,18/03/2023,Customer_10,West,Furniture,Tables,Product_30,9,4759.04,905.59,Profit,3,2023,Mar
+10081,19/03/2023,Customer_118,North,Office Supplies,Storage,Product_18,1,417.05,-37.31,Loss,3,2023,Mar
+10082,20/03/2023,Customer_86,East,Technology,Phones,Product_27,9,2008.35,401.33,Profit,3,2023,Mar
+10083,21/03/2023,Customer_149,West,Furniture,Chairs,Product_55,1,504.86,-43.05,Loss,3,2023,Mar
+10084,22/03/2023,Customer_23,North,Office Supplies,Binders,Product_53,3,2764.86,552.87,Profit,3,2023,Mar
+10085,23/03/2023,Customer_110,North,Furniture,Tables,Product_51,9,4278.31,-4.54,Loss,3,2023,Mar
+10086,24/03/2023,Customer_32,South,Furniture,Chairs,Product_92,8,1194.69,300.21,Profit,3,2023,Mar
+10087,25/03/2023,Customer_3,East,Technology,Accessories,Product_50,6,3423.55,370.16,Profit,3,2023,Mar
+10088,26/03/2023,Customer_145,West,Furniture,Tables,Product_47,9,4846.27,-313.25,Loss,3,2023,Mar
+10089,27/03/2023,Customer_103,South,Technology,Accessories,Product_64,3,3966.41,617.75,Profit,3,2023,Mar
+10090,28/03/2023,Customer_52,North,Office Supplies,Paper,Product_38,3,3118.82,482.35,Profit,3,2023,Mar
+10091,29/03/2023,Customer_81,North,Furniture,Bookcases,Product_29,3,2103.41,313.06,Profit,3,2023,Mar
+10092,30/03/2023,Customer_69,South,Office Supplies,Binders,Product_6,8,2562.16,8.45,Profit,3,2023,Mar
+10093,31/03/2023,Customer_111,North,Furniture,Tables,Product_23,3,1778.01,272.68,Profit,3,2023,Mar
+10094,01/04/2023,Customer_104,West,Technology,Accessories,Product_56,4,2121.44,379.88,Profit,4,2023,Apr
+10095,02/04/2023,Customer_61,South,Furniture,Bookcases,Product_51,2,4396.72,466.47,Profit,4,2023,Apr
+10096,03/04/2023,Customer_149,South,Technology,Phones,Product_1,6,1010.89,11.56,Profit,4,2023,Apr
+10097,04/04/2023,Customer_78,South,Furniture,Chairs,Product_45,1,1908.76,491.86,Profit,4,2023,Apr
+10098,05/04/2023,Customer_56,South,Technology,Phones,Product_63,6,642.99,59.45,Profit,4,2023,Apr
+10099,06/04/2023,Customer_99,North,Furniture,Chairs,Product_52,1,1529.01,340.17,Profit,4,2023,Apr
+10100,07/04/2023,Customer_78,West,Technology,Accessories,Product_2,7,1978.27,185.58,Profit,4,2023,Apr
+10101,08/04/2023,Customer_3,East,Furniture,Tables,Product_23,7,376.08,0.37,Profit,4,2023,Apr
+10102,09/04/2023,Customer_115,East,Office Supplies,Storage,Product_64,6,2754.14,-157.35,Loss,4,2023,Apr
+10103,10/04/2023,Customer_17,East,Furniture,Bookcases,Product_86,9,2010.96,-184.95,Loss,4,2023,Apr
+10104,11/04/2023,Customer_25,West,Office Supplies,Paper,Product_10,4,774.86,198.53,Profit,4,2023,Apr
+10105,12/04/2023,Customer_34,East,Technology,Phones,Product_8,6,2592.52,-169.11,Loss,4,2023,Apr
+10106,13/04/2023,Customer_26,West,Furniture,Bookcases,Product_98,4,2018.11,70.59,Profit,4,2023,Apr
+10107,14/04/2023,Customer_150,North,Technology,Accessories,Product_70,1,4935.27,702.34,Profit,4,2023,Apr
+10108,15/04/2023,Customer_55,North,Office Supplies,Storage,Product_3,8,2541.49,610.79,Profit,4,2023,Apr
+10109,16/04/2023,Customer_66,West,Technology,Accessories,Product_92,6,2169.9,635.68,Profit,4,2023,Apr
+10110,17/04/2023,Customer_62,North,Technology,Accessories,Product_66,8,4121.95,13.03,Profit,4,2023,Apr
+10111,18/04/2023,Customer_70,South,Technology,Accessories,Product_68,5,2943.74,35.3,Profit,4,2023,Apr
+10112,19/04/2023,Customer_90,South,Technology,Phones,Product_64,1,3733.99,417.97,Profit,4,2023,Apr
+10113,20/04/2023,Customer_134,South,Office Supplies,Binders,Product_10,3,2629.3,717.29,Profit,4,2023,Apr
+10114,21/04/2023,Customer_130,West,Furniture,Bookcases,Product_65,8,2834.83,-54.73,Loss,4,2023,Apr
+10115,22/04/2023,Customer_38,East,Technology,Phones,Product_35,8,213.01,-11.36,Loss,4,2023,Apr
+10116,23/04/2023,Customer_78,North,Office Supplies,Storage,Product_75,2,4661.74,1082.68,Profit,4,2023,Apr
+10117,24/04/2023,Customer_64,South,Furniture,Tables,Product_60,8,1069.92,-78.53,Loss,4,2023,Apr
+10118,25/04/2023,Customer_5,East,Furniture,Bookcases,Product_78,3,4017.28,-77.73,Loss,4,2023,Apr
+10119,26/04/2023,Customer_146,West,Office Supplies,Paper,Product_72,9,1922.39,482.29,Profit,4,2023,Apr
+10120,26/04/2023,Customer_23,East,Technology,Laptops,Product_15,1,4518.4,676.14,Profit,4,2023,Apr
+10121,27/04/2023,Customer_53,West,Furniture,Chairs,Product_51,2,1905.74,107.85,Profit,4,2023,Apr
+10122,28/04/2023,Customer_42,West,Technology,Accessories,Product_15,3,2271.34,75.24,Profit,4,2023,Apr
+10123,29/04/2023,Customer_38,North,Technology,Phones,Product_97,4,2578.03,506.8,Profit,4,2023,Apr
+10124,30/04/2023,Customer_86,South,Furniture,Chairs,Product_10,4,3937.15,-168.31,Loss,4,2023,Apr
+10125,01/05/2023,Customer_109,West,Furniture,Bookcases,Product_52,4,3822.25,-224.88,Loss,5,2023,May
+10126,02/05/2023,Customer_76,North,Technology,Phones,Product_2,4,2791.33,263.9,Profit,5,2023,May
+10127,03/05/2023,Customer_148,East,Technology,Accessories,Product_74,5,3072.52,387.76,Profit,5,2023,May
+10128,04/05/2023,Customer_111,West,Office Supplies,Paper,Product_60,8,2124.09,180.13,Profit,5,2023,May
+10129,05/05/2023,Customer_92,East,Technology,Phones,Product_9,1,4628,846.44,Profit,5,2023,May
+10130,06/05/2023,Customer_11,East,Office Supplies,Storage,Product_1,6,3734.93,1022.43,Profit,5,2023,May
+10131,07/05/2023,Customer_57,North,Office Supplies,Binders,Product_63,6,4927.24,1160.66,Profit,5,2023,May
+10132,08/05/2023,Customer_53,North,Office Supplies,Storage,Product_74,9,1291.5,184.89,Profit,5,2023,May
+10133,09/05/2023,Customer_25,South,Furniture,Chairs,Product_75,4,3097.86,-168.19,Loss,5,2023,May
+10134,10/05/2023,Customer_128,East,Office Supplies,Paper,Product_59,1,2435.36,224.87,Profit,5,2023,May
+10135,11/05/2023,Customer_88,North,Technology,Accessories,Product_49,4,1391.49,182.36,Profit,5,2023,May
+10136,12/05/2023,Customer_49,East,Furniture,Bookcases,Product_81,2,1532.42,-18.33,Loss,5,2023,May
+10137,13/05/2023,Customer_49,East,Furniture,Chairs,Product_1,8,2875.07,702.24,Profit,5,2023,May
+10138,14/05/2023,Customer_62,West,Furniture,Tables,Product_30,3,3799.81,-60.94,Loss,5,2023,May
+10139,15/05/2023,Customer_19,South,Furniture,Chairs,Product_1,8,375.44,33.35,Profit,5,2023,May
+10140,16/05/2023,Customer_114,South,Office Supplies,Storage,Product_38,1,2375.79,260.76,Profit,5,2023,May
+10141,17/05/2023,Customer_103,East,Technology,Accessories,Product_32,7,694.31,23.43,Profit,5,2023,May
+10142,18/05/2023,Customer_87,East,Office Supplies,Paper,Product_92,1,4507.67,498.69,Profit,5,2023,May
+10143,19/05/2023,Customer_67,West,Office Supplies,Storage,Product_87,7,3362.83,-299.84,Loss,5,2023,May
+10144,20/05/2023,Customer_67,East,Technology,Accessories,Product_97,5,294.61,-17.19,Loss,5,2023,May
+10145,21/05/2023,Customer_46,East,Technology,Laptops,Product_16,8,4065.51,1201.32,Profit,5,2023,May
+10146,22/05/2023,Customer_7,South,Furniture,Tables,Product_7,2,1183.92,20.43,Profit,5,2023,May
+10147,23/05/2023,Customer_36,North,Furniture,Bookcases,Product_60,3,4271.01,-217.35,Loss,5,2023,May
+10148,24/05/2023,Customer_119,West,Office Supplies,Paper,Product_20,2,4571,685.21,Profit,5,2023,May
+10149,25/05/2023,Customer_53,West,Furniture,Chairs,Product_99,2,2165.18,261.59,Profit,5,2023,May
+10150,26/05/2023,Customer_59,South,Office Supplies,Paper,Product_87,8,3942.84,-214.12,Loss,5,2023,May
+10151,27/05/2023,Customer_25,East,Furniture,Tables,Product_73,8,307.85,2.3,Profit,5,2023,May
+10152,28/05/2023,Customer_37,East,Office Supplies,Paper,Product_70,2,4207.67,1236.05,Profit,5,2023,May
+10153,29/05/2023,Customer_17,North,Office Supplies,Binders,Product_25,2,4112.26,408.09,Profit,5,2023,May
+10154,30/05/2023,Customer_27,North,Office Supplies,Paper,Product_31,6,3656.97,-209.79,Loss,5,2023,May
+10155,31/05/2023,Customer_53,East,Office Supplies,Storage,Product_10,9,3067.58,430.1,Profit,5,2023,May
+10156,01/06/2023,Customer_54,East,Furniture,Chairs,Product_65,2,2210.1,117.7,Profit,6,2023,Jun
+10157,02/06/2023,Customer_11,West,Technology,Phones,Product_11,5,3095.13,-5.76,Loss,6,2023,Jun
+10158,03/06/2023,Customer_55,East,Furniture,Bookcases,Product_24,2,1626.18,205.81,Profit,6,2023,Jun
+10159,03/06/2023,Customer_148,East,Office Supplies,Paper,Product_99,4,3716.35,-52.12,Loss,6,2023,Jun
+10160,04/06/2023,Customer_73,North,Technology,Phones,Product_40,2,2582.56,358.3,Profit,6,2023,Jun
+10161,05/06/2023,Customer_39,East,Furniture,Chairs,Product_3,9,2578.36,452.14,Profit,6,2023,Jun
+10162,06/06/2023,Customer_98,West,Office Supplies,Binders,Product_19,6,211.23,60.64,Profit,6,2023,Jun
+10163,07/06/2023,Customer_55,North,Furniture,Bookcases,Product_47,9,4603.11,-208.39,Loss,6,2023,Jun
+10164,08/06/2023,Customer_118,West,Office Supplies,Storage,Product_70,7,3714.68,826.98,Profit,6,2023,Jun
+10165,09/06/2023,Customer_109,South,Furniture,Tables,Product_47,9,2549.24,-29.36,Loss,6,2023,Jun
+10166,10/06/2023,Customer_135,South,Office Supplies,Storage,Product_79,6,4996.9,611.23,Profit,6,2023,Jun
+10167,11/06/2023,Customer_59,East,Furniture,Bookcases,Product_93,2,1627.28,438.97,Profit,6,2023,Jun
+10168,12/06/2023,Customer_103,North,Office Supplies,Storage,Product_14,2,4337.8,1031.61,Profit,6,2023,Jun
+10169,13/06/2023,Customer_37,East,Technology,Accessories,Product_40,3,2891.25,267.22,Profit,6,2023,Jun
+10170,14/06/2023,Customer_4,North,Office Supplies,Storage,Product_86,8,2141.53,276.2,Profit,6,2023,Jun
+10171,15/06/2023,Customer_55,East,Furniture,Chairs,Product_42,2,3204.28,815.14,Profit,6,2023,Jun
+10172,16/06/2023,Customer_96,East,Office Supplies,Paper,Product_39,2,201.14,-5.19,Loss,6,2023,Jun
+10173,17/06/2023,Customer_16,West,Office Supplies,Binders,Product_10,5,3882.5,235.95,Profit,6,2023,Jun
+10174,18/06/2023,Customer_3,North,Office Supplies,Binders,Product_14,1,1814.58,197.8,Profit,6,2023,Jun
+10175,19/06/2023,Customer_73,East,Office Supplies,Paper,Product_49,9,1622.28,-10.64,Loss,6,2023,Jun
+10176,20/06/2023,Customer_39,West,Furniture,Bookcases,Product_63,6,4759.81,1021.16,Profit,6,2023,Jun
+10177,21/06/2023,Customer_52,West,Office Supplies,Storage,Product_59,7,4537.88,1341.73,Profit,6,2023,Jun
+10178,22/06/2023,Customer_57,South,Furniture,Bookcases,Product_41,2,1306.73,303.5,Profit,6,2023,Jun
+10179,23/06/2023,Customer_54,East,Furniture,Tables,Product_87,5,3942.01,157.88,Profit,6,2023,Jun
+10180,24/06/2023,Customer_82,South,Furniture,Chairs,Product_17,3,4653.21,1386.49,Profit,6,2023,Jun
+10181,25/06/2023,Customer_73,West,Technology,Accessories,Product_14,9,1277.31,-13.38,Loss,6,2023,Jun
+10182,26/06/2023,Customer_76,South,Furniture,Tables,Product_9,9,2395.67,135.28,Profit,6,2023,Jun
+10183,27/06/2023,Customer_124,East,Technology,Phones,Product_38,8,2844.12,-185.45,Loss,6,2023,Jun
+10184,28/06/2023,Customer_60,West,Technology,Phones,Product_77,5,434.16,49.08,Profit,6,2023,Jun
+10185,29/06/2023,Customer_67,West,Furniture,Chairs,Product_40,3,4285.79,420.26,Profit,6,2023,Jun
+10186,30/06/2023,Customer_147,West,Office Supplies,Storage,Product_40,8,4349.57,841.92,Profit,6,2023,Jun
+10187,01/07/2023,Customer_100,East,Furniture,Bookcases,Product_27,9,4363.01,799.94,Profit,7,2023,Jul
+10188,02/07/2023,Customer_31,East,Office Supplies,Storage,Product_42,9,4431.86,1260.98,Profit,7,2023,Jul
+10189,03/07/2023,Customer_100,South,Office Supplies,Storage,Product_78,2,1297.4,341.84,Profit,7,2023,Jul
+10190,04/07/2023,Customer_17,West,Furniture,Chairs,Product_95,1,1441.7,-32.79,Loss,7,2023,Jul
+10191,05/07/2023,Customer_74,North,Office Supplies,Binders,Product_96,7,3943.26,-225.59,Loss,7,2023,Jul
+10192,06/07/2023,Customer_22,West,Office Supplies,Storage,Product_20,5,2082.33,-58.72,Loss,7,2023,Jul
+10193,07/07/2023,Customer_138,South,Office Supplies,Storage,Product_65,1,998.61,208.1,Profit,7,2023,Jul
+10194,08/07/2023,Customer_125,West,Office Supplies,Paper,Product_7,4,558.53,134.59,Profit,7,2023,Jul
+10195,09/07/2023,Customer_58,East,Furniture,Bookcases,Product_26,3,4143.26,201.92,Profit,7,2023,Jul
+10196,10/07/2023,Customer_141,North,Office Supplies,Paper,Product_39,3,2448.99,680.14,Profit,7,2023,Jul
+10197,11/07/2023,Customer_84,South,Technology,Accessories,Product_75,2,4164.42,80.58,Profit,7,2023,Jul
+10198,12/07/2023,Customer_47,West,Technology,Accessories,Product_59,5,4764.15,-188.55,Loss,7,2023,Jul
+10199,12/07/2023,Customer_58,West,Office Supplies,Storage,Product_38,1,1516.23,445.15,Profit,7,2023,Jul
+10200,13/07/2023,Customer_24,West,Technology,Laptops,Product_18,9,1222.9,-107.06,Loss,7,2023,Jul
+10201,14/07/2023,Customer_93,North,Technology,Accessories,Product_8,1,4847.33,-125.01,Loss,7,2023,Jul
+10202,15/07/2023,Customer_93,West,Technology,Accessories,Product_44,3,4254.96,869.75,Profit,7,2023,Jul
+10203,16/07/2023,Customer_17,South,Furniture,Tables,Product_84,9,3159.92,690.81,Profit,7,2023,Jul
+10204,17/07/2023,Customer_117,South,Furniture,Tables,Product_88,6,1282.59,-45.75,Loss,7,2023,Jul
+10205,18/07/2023,Customer_110,East,Technology,Phones,Product_95,2,917.99,78.8,Profit,7,2023,Jul
+10206,19/07/2023,Customer_136,East,Office Supplies,Storage,Product_86,6,3535.91,862.94,Profit,7,2023,Jul
+10207,20/07/2023,Customer_86,West,Technology,Phones,Product_20,6,1361.82,401.28,Profit,7,2023,Jul
+10208,21/07/2023,Customer_2,North,Furniture,Tables,Product_33,1,3923.86,1084.93,Profit,7,2023,Jul
+10209,22/07/2023,Customer_103,South,Furniture,Chairs,Product_38,6,596.04,136.97,Profit,7,2023,Jul
+10210,23/07/2023,Customer_106,East,Technology,Laptops,Product_44,2,3509.43,772.9,Profit,7,2023,Jul
+10211,24/07/2023,Customer_6,North,Furniture,Bookcases,Product_95,9,796.26,205.82,Profit,7,2023,Jul
+10212,25/07/2023,Customer_62,East,Furniture,Tables,Product_7,4,4688.97,1307.94,Profit,7,2023,Jul
+10213,26/07/2023,Customer_127,North,Technology,Laptops,Product_60,3,4123.03,333.67,Profit,7,2023,Jul
+10214,27/07/2023,Customer_12,North,Office Supplies,Paper,Product_25,7,591.82,-44.89,Loss,7,2023,Jul
+10215,28/07/2023,Customer_136,North,Furniture,Bookcases,Product_53,4,1252.23,363.58,Profit,7,2023,Jul
+10216,29/07/2023,Customer_150,North,Technology,Accessories,Product_96,3,976.03,-89.46,Loss,7,2023,Jul
+10217,30/07/2023,Customer_93,South,Furniture,Bookcases,Product_63,3,3321.56,-67.04,Loss,7,2023,Jul
+10218,31/07/2023,Customer_24,West,Technology,Phones,Product_37,5,4234.17,-128.39,Loss,7,2023,Jul
+10219,01/08/2023,Customer_117,South,Office Supplies,Paper,Product_100,4,4361.75,573.44,Profit,8,2023,Aug
+10220,02/08/2023,Customer_115,South,Office Supplies,Storage,Product_12,3,4523.37,310.7,Profit,8,2023,Aug
+10221,03/08/2023,Customer_99,South,Technology,Phones,Product_8,1,2435.9,570.97,Profit,8,2023,Aug
+10222,04/08/2023,Customer_119,North,Office Supplies,Storage,Product_69,2,3236.19,159.02,Profit,8,2023,Aug
+10223,05/08/2023,Customer_84,South,Office Supplies,Binders,Product_70,8,2298.39,-140.3,Loss,8,2023,Aug
+10224,06/08/2023,Customer_5,East,Furniture,Bookcases,Product_65,3,1698.31,101.25,Profit,8,2023,Aug
+10225,07/08/2023,Customer_118,South,Furniture,Bookcases,Product_80,3,2378.19,-13.27,Loss,8,2023,Aug
+10226,08/08/2023,Customer_133,West,Office Supplies,Binders,Product_8,1,1817.62,420.88,Profit,8,2023,Aug
+10227,09/08/2023,Customer_107,North,Technology,Phones,Product_47,9,1412.13,61.71,Profit,8,2023,Aug
+10228,10/08/2023,Customer_111,East,Furniture,Chairs,Product_6,8,3952.59,719.98,Profit,8,2023,Aug
+10229,11/08/2023,Customer_37,West,Technology,Phones,Product_26,9,364.1,107.29,Profit,8,2023,Aug
+10230,12/08/2023,Customer_59,North,Furniture,Chairs,Product_33,5,786.13,63.58,Profit,8,2023,Aug
+10231,13/08/2023,Customer_43,South,Furniture,Bookcases,Product_98,5,399.55,-16.25,Loss,8,2023,Aug
+10232,14/08/2023,Customer_38,West,Furniture,Tables,Product_23,8,4870.87,643.17,Profit,8,2023,Aug
+10233,15/08/2023,Customer_8,South,Office Supplies,Binders,Product_85,7,889,245.3,Profit,8,2023,Aug
+10234,16/08/2023,Customer_86,East,Furniture,Bookcases,Product_34,5,3428.49,265.71,Profit,8,2023,Aug
+10235,17/08/2023,Customer_145,South,Furniture,Bookcases,Product_8,2,4897.43,243.49,Profit,8,2023,Aug
+10236,18/08/2023,Customer_33,North,Technology,Phones,Product_19,4,345.86,94.21,Profit,8,2023,Aug
+10237,19/08/2023,Customer_63,North,Technology,Laptops,Product_33,2,2090.55,335.52,Profit,8,2023,Aug
+10238,19/08/2023,Customer_68,South,Furniture,Chairs,Product_4,9,4379.62,932.66,Profit,8,2023,Aug
+10239,20/08/2023,Customer_23,East,Office Supplies,Storage,Product_75,9,4077.66,835.57,Profit,8,2023,Aug
+10240,21/08/2023,Customer_76,South,Furniture,Tables,Product_71,1,2813.55,-274.87,Loss,8,2023,Aug
+10241,22/08/2023,Customer_49,West,Technology,Phones,Product_35,1,2026.01,241.91,Profit,8,2023,Aug
+10242,23/08/2023,Customer_9,East,Office Supplies,Paper,Product_85,2,3017.9,-98.45,Loss,8,2023,Aug
+10243,24/08/2023,Customer_12,North,Office Supplies,Paper,Product_98,9,2500.07,-224.36,Loss,8,2023,Aug
+10244,25/08/2023,Customer_70,South,Furniture,Bookcases,Product_43,7,2761.29,395.31,Profit,8,2023,Aug
+10245,26/08/2023,Customer_124,East,Furniture,Chairs,Product_25,5,1139.73,-110.53,Loss,8,2023,Aug
+10246,27/08/2023,Customer_19,South,Technology,Accessories,Product_78,6,489.28,133.95,Profit,8,2023,Aug
+10247,28/08/2023,Customer_136,West,Furniture,Chairs,Product_36,3,1567.39,35.92,Profit,8,2023,Aug
+10248,29/08/2023,Customer_94,East,Office Supplies,Paper,Product_7,9,2119.54,616.13,Profit,8,2023,Aug
+10249,30/08/2023,Customer_42,West,Technology,Laptops,Product_36,8,4038.95,-105.68,Loss,8,2023,Aug
+10250,31/08/2023,Customer_150,South,Office Supplies,Storage,Product_21,7,4115.59,203.33,Profit,8,2023,Aug
+10251,01/09/2023,Customer_122,North,Office Supplies,Binders,Product_42,8,4009.97,636.15,Profit,9,2023,Sep
+10252,02/09/2023,Customer_19,West,Furniture,Tables,Product_60,8,1427.1,29.72,Profit,9,2023,Sep
+10253,03/09/2023,Customer_69,East,Technology,Laptops,Product_49,1,4085.74,844.37,Profit,9,2023,Sep
+10254,04/09/2023,Customer_37,East,Technology,Laptops,Product_35,6,2469.88,281.92,Profit,9,2023,Sep
+10255,05/09/2023,Customer_2,West,Technology,Accessories,Product_35,9,1313.35,74.02,Profit,9,2023,Sep
+10256,06/09/2023,Customer_24,West,Technology,Phones,Product_46,7,3444.04,265.49,Profit,9,2023,Sep
+10257,07/09/2023,Customer_97,West,Technology,Laptops,Product_3,4,1818.69,476.88,Profit,9,2023,Sep
+10258,08/09/2023,Customer_13,North,Furniture,Chairs,Product_60,4,1287.95,54.09,Profit,9,2023,Sep
+10259,09/09/2023,Customer_50,East,Office Supplies,Binders,Product_44,8,535.67,83.6,Profit,9,2023,Sep
+10260,10/09/2023,Customer_2,South,Furniture,Tables,Product_81,7,1798.41,301.76,Profit,9,2023,Sep
+10261,11/09/2023,Customer_44,South,Technology,Laptops,Product_36,6,2342.49,78.3,Profit,9,2023,Sep
+10262,12/09/2023,Customer_106,South,Furniture,Chairs,Product_30,7,3247.81,655.85,Profit,9,2023,Sep
+10263,13/09/2023,Customer_3,West,Furniture,Bookcases,Product_30,8,3829.58,149.46,Profit,9,2023,Sep
+10264,14/09/2023,Customer_104,West,Furniture,Bookcases,Product_65,5,2116.72,-82.62,Loss,9,2023,Sep
+10265,15/09/2023,Customer_32,North,Furniture,Tables,Product_16,2,2700.6,403.56,Profit,9,2023,Sep
+10266,16/09/2023,Customer_114,North,Office Supplies,Paper,Product_66,7,502.92,-26.62,Loss,9,2023,Sep
+10267,17/09/2023,Customer_75,East,Furniture,Chairs,Product_52,1,1862.34,-8.15,Loss,9,2023,Sep
+10268,18/09/2023,Customer_150,East,Office Supplies,Storage,Product_15,6,4723.46,1177.72,Profit,9,2023,Sep
+10269,19/09/2023,Customer_42,South,Office Supplies,Binders,Product_82,1,2077.01,208.66,Profit,9,2023,Sep
+10270,20/09/2023,Customer_67,West,Furniture,Bookcases,Product_7,6,3436.66,388.32,Profit,9,2023,Sep
+10271,21/09/2023,Customer_20,South,Office Supplies,Binders,Product_10,2,1748.13,-158.8,Loss,9,2023,Sep
+10272,22/09/2023,Customer_95,South,Furniture,Tables,Product_65,4,836.12,204.69,Profit,9,2023,Sep
+10273,23/09/2023,Customer_134,North,Office Supplies,Paper,Product_13,3,4180.8,112.93,Profit,9,2023,Sep
+10274,24/09/2023,Customer_79,West,Furniture,Tables,Product_45,9,527.23,-47.28,Loss,9,2023,Sep
+10275,25/09/2023,Customer_93,East,Furniture,Bookcases,Product_2,6,2629.48,199.33,Profit,9,2023,Sep
+10276,26/09/2023,Customer_10,North,Technology,Accessories,Product_2,2,2055.01,258.47,Profit,9,2023,Sep
+10277,26/09/2023,Customer_83,North,Office Supplies,Storage,Product_99,9,3820.42,564.65,Profit,9,2023,Sep
+10278,27/09/2023,Customer_80,West,Furniture,Chairs,Product_97,7,3956.94,24.35,Profit,9,2023,Sep
+10279,28/09/2023,Customer_124,South,Technology,Phones,Product_50,4,1316.7,-15.38,Loss,9,2023,Sep
+10280,29/09/2023,Customer_7,East,Technology,Phones,Product_92,3,4455.7,356.07,Profit,9,2023,Sep
+10281,30/09/2023,Customer_130,South,Office Supplies,Paper,Product_91,5,1049.06,57.52,Profit,9,2023,Sep
+10282,01/10/2023,Customer_58,West,Furniture,Tables,Product_39,7,3993.62,530.59,Profit,10,2023,Oct
+10283,02/10/2023,Customer_82,North,Furniture,Chairs,Product_45,5,1752.8,409.67,Profit,10,2023,Oct
+10284,03/10/2023,Customer_52,West,Furniture,Bookcases,Product_55,5,1476.09,233.87,Profit,10,2023,Oct
+10285,04/10/2023,Customer_42,North,Furniture,Tables,Product_42,2,810.56,199.29,Profit,10,2023,Oct
+10286,05/10/2023,Customer_129,South,Furniture,Chairs,Product_60,9,4785.61,1027.76,Profit,10,2023,Oct
+10287,06/10/2023,Customer_21,West,Furniture,Chairs,Product_75,8,4236.18,-358.51,Loss,10,2023,Oct
+10288,07/10/2023,Customer_79,North,Technology,Laptops,Product_60,1,2054.47,164.46,Profit,10,2023,Oct
+10289,08/10/2023,Customer_87,North,Technology,Phones,Product_8,1,920.81,179.53,Profit,10,2023,Oct
+10290,09/10/2023,Customer_17,North,Furniture,Chairs,Product_20,3,3781.79,618.75,Profit,10,2023,Oct
+10291,10/10/2023,Customer_143,East,Furniture,Tables,Product_7,4,2417.35,717.07,Profit,10,2023,Oct
+10292,11/10/2023,Customer_96,West,Technology,Accessories,Product_64,6,1035.72,-62.81,Loss,10,2023,Oct
+10293,12/10/2023,Customer_136,West,Office Supplies,Paper,Product_25,1,596.56,63.15,Profit,10,2023,Oct
+10294,13/10/2023,Customer_126,West,Furniture,Tables,Product_78,4,3403.28,-326.13,Loss,10,2023,Oct
+10295,14/10/2023,Customer_10,North,Furniture,Chairs,Product_36,2,4807.17,438.9,Profit,10,2023,Oct
+10296,15/10/2023,Customer_11,South,Technology,Laptops,Product_15,2,3089.03,410.75,Profit,10,2023,Oct
+10297,16/10/2023,Customer_114,South,Furniture,Tables,Product_30,9,1278.15,62.46,Profit,10,2023,Oct
+10298,17/10/2023,Customer_122,West,Furniture,Bookcases,Product_94,3,4457.24,705.69,Profit,10,2023,Oct
+10299,18/10/2023,Customer_149,North,Technology,Accessories,Product_21,2,4263.27,1140.73,Profit,10,2023,Oct
+10300,19/10/2023,Customer_150,East,Office Supplies,Paper,Product_89,6,3696.76,778.46,Profit,10,2023,Oct
+10301,20/10/2023,Customer_27,South,Office Supplies,Binders,Product_95,5,3694.15,-209.91,Loss,10,2023,Oct
+10302,21/10/2023,Customer_97,West,Technology,Accessories,Product_3,6,923.25,34.12,Profit,10,2023,Oct
+10303,22/10/2023,Customer_108,East,Technology,Laptops,Product_25,7,2912.11,511.23,Profit,10,2023,Oct
+10304,23/10/2023,Customer_129,West,Furniture,Bookcases,Product_5,8,972.07,119.78,Profit,10,2023,Oct
+10305,24/10/2023,Customer_10,North,Technology,Phones,Product_46,2,1533.93,-34.39,Loss,10,2023,Oct
+10306,25/10/2023,Customer_86,South,Technology,Accessories,Product_90,9,1102.52,46.48,Profit,10,2023,Oct
+10307,26/10/2023,Customer_121,West,Office Supplies,Paper,Product_75,9,4196.87,-401.17,Loss,10,2023,Oct
+10308,27/10/2023,Customer_132,East,Technology,Accessories,Product_4,5,1666.9,417.83,Profit,10,2023,Oct
+10309,28/10/2023,Customer_54,West,Office Supplies,Paper,Product_21,5,3046.61,172.47,Profit,10,2023,Oct
+10310,29/10/2023,Customer_17,East,Office Supplies,Paper,Product_71,4,1001.05,-27.5,Loss,10,2023,Oct
+10311,30/10/2023,Customer_132,West,Furniture,Tables,Product_24,7,3672.34,-214.26,Loss,10,2023,Oct
+10312,31/10/2023,Customer_49,East,Office Supplies,Paper,Product_83,3,4063.95,32.22,Profit,10,2023,Oct
+10313,01/11/2023,Customer_100,West,Office Supplies,Binders,Product_19,5,3780.44,1106.87,Profit,11,2023,Nov
+10314,02/11/2023,Customer_63,West,Furniture,Tables,Product_92,2,1775.33,130.68,Profit,11,2023,Nov
+10315,03/11/2023,Customer_145,South,Technology,Accessories,Product_4,1,4992.07,1364.06,Profit,11,2023,Nov
+10316,04/11/2023,Customer_137,South,Technology,Accessories,Product_16,7,3492.37,1035.32,Profit,11,2023,Nov
+10317,04/11/2023,Customer_107,North,Furniture,Chairs,Product_94,3,2914.64,850.66,Profit,11,2023,Nov
+10318,05/11/2023,Customer_147,South,Office Supplies,Paper,Product_35,3,1510.74,162,Profit,11,2023,Nov
+10319,06/11/2023,Customer_49,North,Office Supplies,Paper,Product_74,5,4389.11,1039.22,Profit,11,2023,Nov
+10320,07/11/2023,Customer_129,West,Furniture,Tables,Product_57,7,3229.62,-258.57,Loss,11,2023,Nov
+10321,08/11/2023,Customer_31,West,Office Supplies,Binders,Product_24,9,962.76,138.72,Profit,11,2023,Nov
+10322,09/11/2023,Customer_135,East,Furniture,Chairs,Product_55,6,531,-40.98,Loss,11,2023,Nov
+10323,10/11/2023,Customer_70,West,Office Supplies,Paper,Product_73,9,1505.36,306.73,Profit,11,2023,Nov
+10324,11/11/2023,Customer_21,West,Furniture,Bookcases,Product_50,9,500.74,131.48,Profit,11,2023,Nov
+10325,12/11/2023,Customer_148,West,Furniture,Bookcases,Product_15,2,1867.25,485.36,Profit,11,2023,Nov
+10326,13/11/2023,Customer_58,North,Technology,Phones,Product_82,9,450.84,30.44,Profit,11,2023,Nov
+10327,14/11/2023,Customer_147,East,Furniture,Bookcases,Product_89,1,3680.75,-86.58,Loss,11,2023,Nov
+10328,15/11/2023,Customer_127,South,Furniture,Chairs,Product_71,5,1078.47,-98.34,Loss,11,2023,Nov
+10329,16/11/2023,Customer_28,South,Office Supplies,Storage,Product_43,2,2816.51,823,Profit,11,2023,Nov
+10330,17/11/2023,Customer_98,North,Furniture,Bookcases,Product_74,6,3597.61,422.41,Profit,11,2023,Nov
+10331,18/11/2023,Customer_74,South,Furniture,Chairs,Product_16,2,4739.35,1137.4,Profit,11,2023,Nov
+10332,19/11/2023,Customer_38,West,Technology,Phones,Product_59,8,3796.56,61.64,Profit,11,2023,Nov
+10333,20/11/2023,Customer_21,West,Office Supplies,Storage,Product_26,7,449.39,96.4,Profit,11,2023,Nov
+10334,21/11/2023,Customer_79,South,Technology,Laptops,Product_92,8,3819.72,-354.55,Loss,11,2023,Nov
+10335,22/11/2023,Customer_66,North,Office Supplies,Storage,Product_3,1,4743.86,588.58,Profit,11,2023,Nov
+10336,23/11/2023,Customer_23,North,Furniture,Tables,Product_50,4,2589.5,-149.7,Loss,11,2023,Nov
+10337,24/11/2023,Customer_41,West,Technology,Accessories,Product_85,8,2317.15,-50.41,Loss,11,2023,Nov
+10338,25/11/2023,Customer_42,West,Technology,Phones,Product_84,8,2100.66,558.85,Profit,11,2023,Nov
+10339,26/11/2023,Customer_27,South,Office Supplies,Paper,Product_40,3,1720.46,417.85,Profit,11,2023,Nov
+10340,27/11/2023,Customer_101,West,Office Supplies,Binders,Product_48,8,3070.94,-266.09,Loss,11,2023,Nov
+10341,28/11/2023,Customer_19,West,Technology,Phones,Product_9,6,2313.55,338.05,Profit,11,2023,Nov
+10342,29/11/2023,Customer_21,South,Technology,Laptops,Product_13,7,1734.4,512.28,Profit,11,2023,Nov
+10343,30/11/2023,Customer_25,East,Office Supplies,Paper,Product_97,5,4902.96,796.5,Profit,11,2023,Nov
+10344,01/12/2023,Customer_9,West,Furniture,Tables,Product_50,3,1206.81,62.28,Profit,12,2023,Dec
+10345,02/12/2023,Customer_108,West,Office Supplies,Storage,Product_73,2,3846,1135.44,Profit,12,2023,Dec
+10346,03/12/2023,Customer_34,North,Furniture,Tables,Product_51,5,4132.42,1041.08,Profit,12,2023,Dec
+10347,04/12/2023,Customer_17,North,Technology,Laptops,Product_11,6,3794.37,608.84,Profit,12,2023,Dec
+10348,05/12/2023,Customer_66,East,Office Supplies,Storage,Product_40,2,1419.08,-124.25,Loss,12,2023,Dec
+10349,06/12/2023,Customer_87,West,Technology,Accessories,Product_63,1,1002.23,162.47,Profit,12,2023,Dec
+10350,07/12/2023,Customer_57,North,Technology,Laptops,Product_53,5,2660.74,58.87,Profit,12,2023,Dec
+10351,08/12/2023,Customer_99,West,Office Supplies,Paper,Product_77,9,4537.32,-31.28,Loss,12,2023,Dec
+10352,09/12/2023,Customer_91,South,Technology,Laptops,Product_46,7,3323.69,829.89,Profit,12,2023,Dec
+10353,10/12/2023,Customer_147,South,Office Supplies,Paper,Product_78,3,4349.91,516.16,Profit,12,2023,Dec
+10354,11/12/2023,Customer_150,West,Technology,Phones,Product_83,6,401.72,78.72,Profit,12,2023,Dec
+10355,12/12/2023,Customer_71,South,Office Supplies,Storage,Product_63,4,4164.99,748.56,Profit,12,2023,Dec
+10356,12/12/2023,Customer_142,West,Furniture,Bookcases,Product_38,3,3215.54,363.58,Profit,12,2023,Dec
+10357,13/12/2023,Customer_64,North,Furniture,Chairs,Product_52,9,528.04,2.81,Profit,12,2023,Dec
+10358,14/12/2023,Customer_68,West,Furniture,Tables,Product_8,9,3072.12,58.05,Profit,12,2023,Dec
+10359,15/12/2023,Customer_127,East,Office Supplies,Binders,Product_55,8,1785.96,64.58,Profit,12,2023,Dec
+10360,16/12/2023,Customer_11,West,Furniture,Tables,Product_50,3,4013.98,-345.73,Loss,12,2023,Dec
+10361,17/12/2023,Customer_137,West,Furniture,Bookcases,Product_35,5,3362.36,3.1,Profit,12,2023,Dec
+10362,18/12/2023,Customer_76,South,Furniture,Tables,Product_76,7,4419.1,568.78,Profit,12,2023,Dec
+10363,19/12/2023,Customer_93,South,Office Supplies,Storage,Product_21,4,860.11,31.24,Profit,12,2023,Dec
+10364,20/12/2023,Customer_55,East,Technology,Laptops,Product_92,4,3040.15,550.43,Profit,12,2023,Dec
+10365,21/12/2023,Customer_91,East,Office Supplies,Binders,Product_1,8,4859.68,24.64,Profit,12,2023,Dec
+10366,22/12/2023,Customer_61,West,Technology,Laptops,Product_6,1,540.47,0.95,Profit,12,2023,Dec
+10367,23/12/2023,Customer_93,North,Office Supplies,Storage,Product_99,1,872.12,9.35,Profit,12,2023,Dec
+10368,24/12/2023,Customer_141,North,Office Supplies,Storage,Product_49,1,2347.85,210.64,Profit,12,2023,Dec
+10369,25/12/2023,Customer_90,East,Office Supplies,Binders,Product_85,1,1251.53,-106.77,Loss,12,2023,Dec
+10370,26/12/2023,Customer_126,North,Furniture,Chairs,Product_9,6,1248.85,73.33,Profit,12,2023,Dec
+10371,27/12/2023,Customer_59,East,Furniture,Chairs,Product_55,3,3161.92,-172.21,Loss,12,2023,Dec
+10372,28/12/2023,Customer_139,North,Furniture,Bookcases,Product_46,3,2569.02,464.74,Profit,12,2023,Dec
+10373,29/12/2023,Customer_109,West,Furniture,Chairs,Product_61,8,2071.39,397.59,Profit,12,2023,Dec
+10374,30/12/2023,Customer_8,North,Furniture,Chairs,Product_91,5,3648.46,1027.45,Profit,12,2023,Dec
+10375,31/12/2023,Customer_84,South,Office Supplies,Storage,Product_18,1,3644.35,844.89,Profit,12,2023,Dec
+10376,01/01/2024,Customer_147,East,Office Supplies,Paper,Product_28,5,4041.7,667.15,Profit,1,2024,Jan
+10377,02/01/2024,Customer_2,East,Furniture,Chairs,Product_29,9,2140.35,60.86,Profit,1,2024,Jan
+10378,03/01/2024,Customer_51,South,Furniture,Tables,Product_73,2,1937.22,266.3,Profit,1,2024,Jan
+10379,04/01/2024,Customer_2,North,Furniture,Bookcases,Product_38,5,4393.75,833.01,Profit,1,2024,Jan
+10380,05/01/2024,Customer_65,East,Technology,Laptops,Product_45,3,882.26,-84.09,Loss,1,2024,Jan
+10381,06/01/2024,Customer_23,West,Technology,Laptops,Product_38,9,4568.65,1019.76,Profit,1,2024,Jan
+10382,07/01/2024,Customer_73,North,Furniture,Tables,Product_30,7,4288.84,264.02,Profit,1,2024,Jan
+10383,08/01/2024,Customer_63,East,Office Supplies,Storage,Product_75,9,2360.59,310.91,Profit,1,2024,Jan
+10384,09/01/2024,Customer_34,West,Office Supplies,Storage,Product_28,1,3085.16,562.22,Profit,1,2024,Jan
+10385,10/01/2024,Customer_47,West,Furniture,Bookcases,Product_19,1,884.45,226.45,Profit,1,2024,Jan
+10386,11/01/2024,Customer_113,South,Furniture,Tables,Product_64,1,3299.95,510.7,Profit,1,2024,Jan
+10387,12/01/2024,Customer_65,East,Furniture,Tables,Product_4,6,4240.27,560.09,Profit,1,2024,Jan
+10388,13/01/2024,Customer_67,East,Furniture,Chairs,Product_45,8,4865.72,-41.87,Loss,1,2024,Jan
+10389,14/01/2024,Customer_50,South,Office Supplies,Storage,Product_59,3,1202.55,325,Profit,1,2024,Jan
+10390,15/01/2024,Customer_124,North,Furniture,Bookcases,Product_35,5,2541.69,-121.95,Loss,1,2024,Jan
+10391,16/01/2024,Customer_29,North,Technology,Laptops,Product_59,1,3094.13,713.76,Profit,1,2024,Jan
+10392,17/01/2024,Customer_68,North,Technology,Laptops,Product_37,6,2069.51,112.18,Profit,1,2024,Jan
+10393,18/01/2024,Customer_123,East,Furniture,Chairs,Product_51,5,2754.84,-89.99,Loss,1,2024,Jan
+10394,19/01/2024,Customer_85,South,Technology,Laptops,Product_21,1,4168.71,765.4,Profit,1,2024,Jan
+10395,20/01/2024,Customer_125,East,Technology,Accessories,Product_13,8,2815.17,-95.44,Loss,1,2024,Jan
+10396,20/01/2024,Customer_99,West,Technology,Laptops,Product_82,1,2546.71,154.61,Profit,1,2024,Jan
+10397,21/01/2024,Customer_85,West,Office Supplies,Binders,Product_28,7,4004.1,338.66,Profit,1,2024,Jan
+10398,22/01/2024,Customer_98,East,Furniture,Chairs,Product_54,5,3612.25,949.22,Profit,1,2024,Jan
+10399,23/01/2024,Customer_5,North,Furniture,Bookcases,Product_56,7,4375.85,-208.9,Loss,1,2024,Jan
+10400,24/01/2024,Customer_147,South,Furniture,Tables,Product_48,3,365.41,105.18,Profit,1,2024,Jan
+10401,25/01/2024,Customer_143,East,Office Supplies,Storage,Product_75,1,1651.75,159.5,Profit,1,2024,Jan
+10402,26/01/2024,Customer_92,East,Furniture,Bookcases,Product_47,2,2970.94,731.54,Profit,1,2024,Jan
+10403,27/01/2024,Customer_72,West,Technology,Accessories,Product_45,9,2952.94,833.97,Profit,1,2024,Jan
+10404,28/01/2024,Customer_63,South,Furniture,Chairs,Product_67,3,4265.45,1097.23,Profit,1,2024,Jan
+10405,29/01/2024,Customer_114,West,Technology,Phones,Product_22,7,2650.08,399.2,Profit,1,2024,Jan
+10406,30/01/2024,Customer_35,West,Furniture,Tables,Product_30,5,3668.99,649.46,Profit,1,2024,Jan
+10407,31/01/2024,Customer_26,North,Furniture,Tables,Product_71,8,242.54,72.55,Profit,1,2024,Jan
+10408,01/02/2024,Customer_1,East,Office Supplies,Storage,Product_37,5,411.98,15.13,Profit,2,2024,Feb
+10409,02/02/2024,Customer_35,South,Furniture,Chairs,Product_63,1,4145.25,927.18,Profit,2,2024,Feb
+10410,03/02/2024,Customer_102,East,Technology,Phones,Product_99,4,3671.12,44.54,Profit,2,2024,Feb
+10411,04/02/2024,Customer_45,North,Technology,Laptops,Product_83,2,4079.53,1138.5,Profit,2,2024,Feb
+10412,05/02/2024,Customer_124,West,Technology,Laptops,Product_60,7,1637.92,-113.43,Loss,2,2024,Feb
+10413,06/02/2024,Customer_39,East,Office Supplies,Paper,Product_8,2,3608.53,601.69,Profit,2,2024,Feb
+10414,07/02/2024,Customer_53,East,Technology,Laptops,Product_65,6,931.18,6.02,Profit,2,2024,Feb
+10415,08/02/2024,Customer_53,East,Furniture,Chairs,Product_57,3,1252.52,-108.38,Loss,2,2024,Feb
+10416,09/02/2024,Customer_54,West,Furniture,Tables,Product_20,4,1101.65,207.02,Profit,2,2024,Feb
+10417,10/02/2024,Customer_79,South,Office Supplies,Paper,Product_30,5,2423.23,-14.88,Loss,2,2024,Feb
+10418,11/02/2024,Customer_34,South,Technology,Phones,Product_98,7,4600.6,866.12,Profit,2,2024,Feb
+10419,12/02/2024,Customer_93,South,Technology,Accessories,Product_18,9,1503.43,91.68,Profit,2,2024,Feb
+10420,13/02/2024,Customer_134,North,Office Supplies,Paper,Product_44,8,4499.49,599.81,Profit,2,2024,Feb
+10421,14/02/2024,Customer_137,East,Furniture,Chairs,Product_34,3,4668.26,1076.9,Profit,2,2024,Feb
+10422,15/02/2024,Customer_112,West,Office Supplies,Storage,Product_76,6,4726.32,325.9,Profit,2,2024,Feb
+10423,16/02/2024,Customer_60,East,Technology,Phones,Product_89,1,756.91,-62.89,Loss,2,2024,Feb
+10424,17/02/2024,Customer_24,West,Technology,Laptops,Product_11,5,867.76,1.47,Profit,2,2024,Feb
+10425,18/02/2024,Customer_140,North,Furniture,Bookcases,Product_42,4,4731.12,35.9,Profit,2,2024,Feb
+10426,19/02/2024,Customer_99,East,Furniture,Chairs,Product_18,9,2593.14,140.15,Profit,2,2024,Feb
+10427,20/02/2024,Customer_13,South,Office Supplies,Storage,Product_13,9,1975.1,-156.15,Loss,2,2024,Feb
+10428,21/02/2024,Customer_100,North,Technology,Laptops,Product_87,6,1217.57,198.39,Profit,2,2024,Feb
+10429,22/02/2024,Customer_36,South,Furniture,Chairs,Product_3,7,1617.45,-73.37,Loss,2,2024,Feb
+10430,23/02/2024,Customer_100,North,Office Supplies,Binders,Product_99,1,3474.53,303.19,Profit,2,2024,Feb
+10431,24/02/2024,Customer_44,East,Furniture,Chairs,Product_53,5,4151.89,883.55,Profit,2,2024,Feb
+10432,25/02/2024,Customer_81,West,Office Supplies,Paper,Product_14,2,1361.07,359.9,Profit,2,2024,Feb
+10433,26/02/2024,Customer_12,South,Office Supplies,Storage,Product_24,1,2565.75,158.35,Profit,2,2024,Feb
+10434,27/02/2024,Customer_65,West,Furniture,Bookcases,Product_28,6,4412.71,-367.74,Loss,2,2024,Feb
+10435,27/02/2024,Customer_134,East,Technology,Phones,Product_96,6,2702.22,784.74,Profit,2,2024,Feb
+10436,28/02/2024,Customer_57,South,Furniture,Chairs,Product_12,4,3911.08,419.21,Profit,2,2024,Feb
+10437,29/02/2024,Customer_75,West,Technology,Phones,Product_97,3,3303,956.81,Profit,2,2024,Feb
+10438,01/03/2024,Customer_104,East,Technology,Phones,Product_29,4,1597.49,-27.42,Loss,3,2024,Mar
+10439,02/03/2024,Customer_4,South,Furniture,Chairs,Product_9,7,1383.7,129.56,Profit,3,2024,Mar
+10440,03/03/2024,Customer_17,East,Technology,Phones,Product_90,6,2747.54,440.66,Profit,3,2024,Mar
+10441,04/03/2024,Customer_11,North,Technology,Laptops,Product_53,3,4501.16,1075.23,Profit,3,2024,Mar
+10442,05/03/2024,Customer_52,South,Technology,Accessories,Product_88,1,3435.83,13.61,Profit,3,2024,Mar
+10443,06/03/2024,Customer_26,North,Office Supplies,Binders,Product_5,2,4472.68,818.9,Profit,3,2024,Mar
+10444,07/03/2024,Customer_15,West,Furniture,Bookcases,Product_61,6,413.91,27.42,Profit,3,2024,Mar
+10445,08/03/2024,Customer_78,South,Office Supplies,Binders,Product_46,6,4819.09,714.98,Profit,3,2024,Mar
+10446,09/03/2024,Customer_108,North,Furniture,Bookcases,Product_81,8,410.72,-13.84,Loss,3,2024,Mar
+10447,10/03/2024,Customer_16,West,Technology,Phones,Product_99,6,2730.72,154.95,Profit,3,2024,Mar
+10448,11/03/2024,Customer_89,South,Technology,Laptops,Product_19,5,2708.19,-33.45,Loss,3,2024,Mar
+10449,12/03/2024,Customer_4,West,Technology,Accessories,Product_29,6,1226.99,-116.3,Loss,3,2024,Mar
+10450,13/03/2024,Customer_80,South,Technology,Phones,Product_34,5,4729.77,1343.51,Profit,3,2024,Mar
+10451,14/03/2024,Customer_94,North,Technology,Phones,Product_43,4,4300.27,899.77,Profit,3,2024,Mar
+10452,15/03/2024,Customer_93,South,Technology,Phones,Product_44,6,980.96,123.63,Profit,3,2024,Mar
+10453,16/03/2024,Customer_104,South,Furniture,Chairs,Product_55,5,243.38,10.42,Profit,3,2024,Mar
+10454,17/03/2024,Customer_108,North,Technology,Laptops,Product_45,3,2257.77,-199.43,Loss,3,2024,Mar
+10455,18/03/2024,Customer_129,West,Office Supplies,Binders,Product_89,2,938.27,277.76,Profit,3,2024,Mar
+10456,19/03/2024,Customer_94,East,Furniture,Bookcases,Product_99,5,1984.28,113.07,Profit,3,2024,Mar
+10457,20/03/2024,Customer_116,North,Furniture,Bookcases,Product_84,2,2970.19,127.27,Profit,3,2024,Mar
+10458,21/03/2024,Customer_58,South,Furniture,Bookcases,Product_20,1,2194.9,524.38,Profit,3,2024,Mar
+10459,22/03/2024,Customer_122,North,Technology,Laptops,Product_17,5,4231.12,849.22,Profit,3,2024,Mar
+10460,23/03/2024,Customer_139,West,Office Supplies,Paper,Product_51,4,3461.84,-34.77,Loss,3,2024,Mar
+10461,24/03/2024,Customer_47,East,Furniture,Bookcases,Product_71,7,1766.42,416.63,Profit,3,2024,Mar
+10462,25/03/2024,Customer_143,South,Office Supplies,Binders,Product_93,4,2213.35,469.55,Profit,3,2024,Mar
+10463,26/03/2024,Customer_68,South,Furniture,Bookcases,Product_15,9,3050.25,-264.99,Loss,3,2024,Mar
+10464,27/03/2024,Customer_24,West,Technology,Phones,Product_4,8,2408.01,-149.25,Loss,3,2024,Mar
+10465,28/03/2024,Customer_116,East,Technology,Laptops,Product_69,8,4404.24,509.3,Profit,3,2024,Mar
+10466,29/03/2024,Customer_54,South,Technology,Laptops,Product_57,9,2824.16,318.59,Profit,3,2024,Mar
+10467,30/03/2024,Customer_3,West,Office Supplies,Storage,Product_51,4,1177.18,-112.97,Loss,3,2024,Mar
+10468,31/03/2024,Customer_141,East,Office Supplies,Storage,Product_58,3,1117.37,26.85,Profit,3,2024,Mar
+10469,01/04/2024,Customer_126,West,Office Supplies,Paper,Product_47,3,1761.42,325.95,Profit,4,2024,Apr
+10470,02/04/2024,Customer_149,West,Office Supplies,Storage,Product_16,6,1258.34,257.95,Profit,4,2024,Apr
+10471,03/04/2024,Customer_9,North,Technology,Accessories,Product_11,2,2813.59,516.94,Profit,4,2024,Apr
+10472,04/04/2024,Customer_111,North,Office Supplies,Paper,Product_21,4,1473.57,207.22,Profit,4,2024,Apr
+10473,05/04/2024,Customer_36,North,Furniture,Tables,Product_88,3,3947.51,723.96,Profit,4,2024,Apr
+10474,06/04/2024,Customer_122,East,Office Supplies,Storage,Product_57,1,3628.77,307.31,Profit,4,2024,Apr
+10475,06/04/2024,Customer_6,West,Furniture,Tables,Product_52,6,4073.94,-89.23,Loss,4,2024,Apr
+10476,07/04/2024,Customer_65,North,Furniture,Bookcases,Product_67,7,770.6,158.66,Profit,4,2024,Apr
+10477,08/04/2024,Customer_146,North,Office Supplies,Storage,Product_83,4,2632.03,144.49,Profit,4,2024,Apr
+10478,09/04/2024,Customer_132,West,Technology,Accessories,Product_59,2,254.81,46.24,Profit,4,2024,Apr
+10479,10/04/2024,Customer_83,North,Furniture,Bookcases,Product_65,8,3589.73,408.21,Profit,4,2024,Apr
+10480,11/04/2024,Customer_147,West,Furniture,Bookcases,Product_80,3,2514.87,-132.29,Loss,4,2024,Apr
+10481,12/04/2024,Customer_2,West,Technology,Accessories,Product_22,4,4353.42,-161.47,Loss,4,2024,Apr
+10482,13/04/2024,Customer_119,East,Technology,Phones,Product_16,8,4024.07,0.75,Profit,4,2024,Apr
+10483,14/04/2024,Customer_124,North,Technology,Accessories,Product_12,8,3214.37,-3.2,Loss,4,2024,Apr
+10484,15/04/2024,Customer_134,North,Office Supplies,Binders,Product_5,1,1672.53,68.88,Profit,4,2024,Apr
+10485,16/04/2024,Customer_62,South,Furniture,Tables,Product_19,1,3106.42,-3.56,Loss,4,2024,Apr
+10486,17/04/2024,Customer_33,North,Office Supplies,Binders,Product_84,7,546.13,-9.74,Loss,4,2024,Apr
+10487,18/04/2024,Customer_128,South,Office Supplies,Storage,Product_93,3,3234.95,-66,Loss,4,2024,Apr
+10488,19/04/2024,Customer_62,North,Furniture,Tables,Product_74,8,4718.11,1254.51,Profit,4,2024,Apr
+10489,20/04/2024,Customer_82,South,Furniture,Tables,Product_84,9,4859.25,-265.7,Loss,4,2024,Apr
+10490,21/04/2024,Customer_10,South,Furniture,Chairs,Product_89,3,1863.32,110.02,Profit,4,2024,Apr
+10491,22/04/2024,Customer_39,East,Technology,Laptops,Product_29,6,1579.82,257.04,Profit,4,2024,Apr
+10492,23/04/2024,Customer_108,East,Technology,Laptops,Product_84,4,528,38.1,Profit,4,2024,Apr
+10493,24/04/2024,Customer_67,South,Technology,Accessories,Product_79,6,2856.22,447.43,Profit,4,2024,Apr
+10494,25/04/2024,Customer_100,East,Technology,Laptops,Product_2,6,2363.3,398.98,Profit,4,2024,Apr
+10495,26/04/2024,Customer_79,East,Furniture,Chairs,Product_22,5,761.92,60.67,Profit,4,2024,Apr
+10496,27/04/2024,Customer_25,North,Technology,Phones,Product_28,2,1172.64,158.35,Profit,4,2024,Apr
+10497,28/04/2024,Customer_83,North,Furniture,Chairs,Product_10,9,2050.94,563,Profit,4,2024,Apr
+10498,29/04/2024,Customer_145,South,Furniture,Chairs,Product_27,6,3162.8,619.16,Profit,4,2024,Apr
+10499,30/04/2024,Customer_111,East,Office Supplies,Paper,Product_4,9,644.6,128.5,Profit,4,2024,Apr
+10500,01/05/2024,Customer_92,North,Furniture,Bookcases,Product_43,8,3672.55,-353.95,Loss,5,2024,May
+10501,02/05/2024,Customer_39,North,Furniture,Chairs,Product_23,8,1361.71,252.76,Profit,5,2024,May
+10502,03/05/2024,Customer_43,West,Technology,Accessories,Product_34,5,341.62,14.48,Profit,5,2024,May
+10503,04/05/2024,Customer_75,West,Technology,Phones,Product_82,1,2238.9,-31.04,Loss,5,2024,May
+10504,05/05/2024,Customer_63,North,Office Supplies,Storage,Product_46,3,4224.76,938.05,Profit,5,2024,May
+10505,06/05/2024,Customer_73,North,Technology,Laptops,Product_6,8,2665.33,3.58,Profit,5,2024,May
+10506,07/05/2024,Customer_37,North,Technology,Phones,Product_82,1,1801.31,443.26,Profit,5,2024,May
+10507,08/05/2024,Customer_114,West,Technology,Phones,Product_37,6,2174.43,542.5,Profit,5,2024,May
+10508,09/05/2024,Customer_4,South,Technology,Laptops,Product_7,9,4158.77,70.5,Profit,5,2024,May
+10509,10/05/2024,Customer_55,East,Furniture,Bookcases,Product_78,1,2557.26,692.62,Profit,5,2024,May
+10510,11/05/2024,Customer_133,North,Office Supplies,Paper,Product_74,5,2162.13,582.93,Profit,5,2024,May
+10511,12/05/2024,Customer_83,East,Furniture,Tables,Product_68,4,4432.11,1000.11,Profit,5,2024,May
+10512,13/05/2024,Customer_23,North,Furniture,Chairs,Product_21,8,1687.07,-0.03,Loss,5,2024,May
+10513,14/05/2024,Customer_46,West,Furniture,Bookcases,Product_55,7,567.85,141.43,Profit,5,2024,May
+10514,14/05/2024,Customer_80,North,Furniture,Tables,Product_85,7,1901.24,194.41,Profit,5,2024,May
+10515,15/05/2024,Customer_150,North,Furniture,Chairs,Product_5,7,572.68,132.6,Profit,5,2024,May
+10516,16/05/2024,Customer_57,East,Office Supplies,Storage,Product_86,3,4221.96,1028.07,Profit,5,2024,May
+10517,17/05/2024,Customer_112,East,Furniture,Chairs,Product_45,4,2404.11,154.91,Profit,5,2024,May
+10518,18/05/2024,Customer_108,South,Furniture,Bookcases,Product_94,6,209.56,39.29,Profit,5,2024,May
+10519,19/05/2024,Customer_122,South,Office Supplies,Paper,Product_36,3,601.06,-55.51,Loss,5,2024,May
+10520,20/05/2024,Customer_47,South,Office Supplies,Binders,Product_19,7,1217.09,29.7,Profit,5,2024,May
+10521,21/05/2024,Customer_33,South,Office Supplies,Storage,Product_97,9,3797.07,488.93,Profit,5,2024,May
+10522,22/05/2024,Customer_98,East,Technology,Accessories,Product_13,1,3542.86,640.76,Profit,5,2024,May
+10523,23/05/2024,Customer_64,North,Office Supplies,Binders,Product_29,1,3230.81,365.09,Profit,5,2024,May
+10524,24/05/2024,Customer_7,South,Technology,Laptops,Product_49,1,2658.97,-144.34,Loss,5,2024,May
+10525,25/05/2024,Customer_131,East,Technology,Phones,Product_29,9,3927.15,567.61,Profit,5,2024,May
+10526,26/05/2024,Customer_54,West,Furniture,Bookcases,Product_73,9,3505.43,4.59,Profit,5,2024,May
+10527,27/05/2024,Customer_108,East,Furniture,Chairs,Product_71,3,4142.66,983.18,Profit,5,2024,May
+10528,28/05/2024,Customer_139,North,Office Supplies,Binders,Product_46,3,1080.52,261.47,Profit,5,2024,May
+10529,29/05/2024,Customer_136,South,Office Supplies,Binders,Product_6,2,4056.98,1057.69,Profit,5,2024,May
+10530,30/05/2024,Customer_57,North,Technology,Phones,Product_45,4,3766.79,900.91,Profit,5,2024,May
+10531,31/05/2024,Customer_123,South,Office Supplies,Paper,Product_93,4,2664.17,787.76,Profit,5,2024,May
+10532,01/06/2024,Customer_59,East,Technology,Accessories,Product_62,8,536.02,102.75,Profit,6,2024,Jun
+10533,02/06/2024,Customer_62,West,Technology,Accessories,Product_49,2,3352.3,615.17,Profit,6,2024,Jun
+10534,03/06/2024,Customer_136,North,Furniture,Bookcases,Product_58,9,4061.57,849.37,Profit,6,2024,Jun
+10535,04/06/2024,Customer_99,North,Furniture,Chairs,Product_83,4,1880.97,321.63,Profit,6,2024,Jun
+10536,05/06/2024,Customer_145,West,Furniture,Bookcases,Product_87,6,1015.43,-22.35,Loss,6,2024,Jun
+10537,06/06/2024,Customer_62,South,Technology,Accessories,Product_76,5,2279.18,477.99,Profit,6,2024,Jun
+10538,07/06/2024,Customer_104,East,Office Supplies,Binders,Product_57,8,3638.71,30.48,Profit,6,2024,Jun
+10539,08/06/2024,Customer_2,South,Furniture,Bookcases,Product_12,1,4335.27,1072.79,Profit,6,2024,Jun
+10540,09/06/2024,Customer_128,South,Technology,Laptops,Product_38,1,2363.73,669.88,Profit,6,2024,Jun
+10541,10/06/2024,Customer_149,South,Furniture,Bookcases,Product_13,1,3256.46,648.99,Profit,6,2024,Jun
+10542,11/06/2024,Customer_23,East,Technology,Accessories,Product_70,4,1470.25,242.28,Profit,6,2024,Jun
+10543,12/06/2024,Customer_1,North,Office Supplies,Binders,Product_63,8,3789.63,-150.66,Loss,6,2024,Jun
+10544,13/06/2024,Customer_60,West,Office Supplies,Paper,Product_46,5,2193.16,560.1,Profit,6,2024,Jun
+10545,14/06/2024,Customer_104,North,Office Supplies,Paper,Product_18,8,2259.13,-44.22,Loss,6,2024,Jun
+10546,15/06/2024,Customer_27,West,Office Supplies,Storage,Product_12,6,4101.03,749.4,Profit,6,2024,Jun
+10547,16/06/2024,Customer_109,East,Technology,Phones,Product_35,3,3791.28,844.19,Profit,6,2024,Jun
+10548,17/06/2024,Customer_149,East,Technology,Accessories,Product_54,3,1659.35,45.2,Profit,6,2024,Jun
+10549,18/06/2024,Customer_86,South,Technology,Laptops,Product_31,3,1701.33,275.17,Profit,6,2024,Jun
+10550,19/06/2024,Customer_99,East,Office Supplies,Paper,Product_80,7,3589.56,84.65,Profit,6,2024,Jun
+10551,20/06/2024,Customer_61,North,Furniture,Chairs,Product_19,4,2131.21,119.85,Profit,6,2024,Jun
+10552,21/06/2024,Customer_48,East,Technology,Laptops,Product_87,4,3595.51,200.24,Profit,6,2024,Jun
+10553,21/06/2024,Customer_51,North,Technology,Laptops,Product_12,5,1983.13,292.33,Profit,6,2024,Jun
+10554,22/06/2024,Customer_14,East,Office Supplies,Paper,Product_32,9,4061.19,755.54,Profit,6,2024,Jun
+10555,23/06/2024,Customer_120,East,Technology,Phones,Product_75,2,3438.97,588.11,Profit,6,2024,Jun
+10556,24/06/2024,Customer_150,East,Furniture,Chairs,Product_65,9,461.08,72.71,Profit,6,2024,Jun
+10557,25/06/2024,Customer_93,South,Technology,Phones,Product_14,6,1060.91,193.14,Profit,6,2024,Jun
+10558,26/06/2024,Customer_118,West,Office Supplies,Paper,Product_94,8,3939.69,566.84,Profit,6,2024,Jun
+10559,27/06/2024,Customer_37,North,Office Supplies,Storage,Product_66,2,3267.35,919.48,Profit,6,2024,Jun
+10560,28/06/2024,Customer_148,West,Office Supplies,Paper,Product_29,6,3754.71,-232.93,Loss,6,2024,Jun
+10561,29/06/2024,Customer_144,South,Office Supplies,Paper,Product_62,7,4595.23,673.32,Profit,6,2024,Jun
+10562,30/06/2024,Customer_88,West,Technology,Accessories,Product_73,8,2607.56,757.43,Profit,6,2024,Jun
+10563,01/07/2024,Customer_57,West,Technology,Accessories,Product_79,7,344.12,89.11,Profit,7,2024,Jul
+10564,02/07/2024,Customer_53,East,Technology,Phones,Product_12,7,499.49,17.04,Profit,7,2024,Jul
+10565,03/07/2024,Customer_11,South,Furniture,Chairs,Product_50,3,4292.23,1181.16,Profit,7,2024,Jul
+10566,04/07/2024,Customer_138,West,Technology,Laptops,Product_52,6,1300.96,114.02,Profit,7,2024,Jul
+10567,05/07/2024,Customer_40,West,Technology,Phones,Product_40,9,2743.43,806.9,Profit,7,2024,Jul
+10568,06/07/2024,Customer_60,South,Technology,Accessories,Product_39,8,1766.02,34.88,Profit,7,2024,Jul
+10569,07/07/2024,Customer_4,East,Furniture,Chairs,Product_82,6,1651.9,479.3,Profit,7,2024,Jul
+10570,08/07/2024,Customer_130,East,Office Supplies,Storage,Product_11,6,4936.3,42.19,Profit,7,2024,Jul
+10571,09/07/2024,Customer_128,South,Office Supplies,Paper,Product_24,8,858.31,113.54,Profit,7,2024,Jul
+10572,10/07/2024,Customer_106,North,Technology,Laptops,Product_56,9,4401.95,337.62,Profit,7,2024,Jul
+10573,11/07/2024,Customer_115,West,Office Supplies,Binders,Product_40,2,1115.48,43.31,Profit,7,2024,Jul
+10574,12/07/2024,Customer_13,North,Furniture,Bookcases,Product_32,7,1156.38,-94.84,Loss,7,2024,Jul
+10575,13/07/2024,Customer_76,West,Furniture,Tables,Product_38,9,1136.8,108.86,Profit,7,2024,Jul
+10576,14/07/2024,Customer_39,West,Technology,Accessories,Product_59,7,761.66,167.48,Profit,7,2024,Jul
+10577,15/07/2024,Customer_134,East,Furniture,Tables,Product_77,1,4535.83,1160.96,Profit,7,2024,Jul
+10578,16/07/2024,Customer_72,North,Furniture,Tables,Product_77,7,4374.11,267.3,Profit,7,2024,Jul
+10579,17/07/2024,Customer_131,North,Technology,Laptops,Product_98,5,831.94,201.23,Profit,7,2024,Jul
+10580,18/07/2024,Customer_6,South,Office Supplies,Binders,Product_32,9,2967.75,366.54,Profit,7,2024,Jul
+10581,19/07/2024,Customer_59,East,Technology,Laptops,Product_93,1,1963.48,-128.01,Loss,7,2024,Jul
+10582,20/07/2024,Customer_31,South,Technology,Phones,Product_85,9,1040.59,175.97,Profit,7,2024,Jul
+10583,21/07/2024,Customer_20,West,Office Supplies,Storage,Product_77,2,3026.88,607.41,Profit,7,2024,Jul
+10584,22/07/2024,Customer_58,West,Furniture,Tables,Product_91,1,1473.78,179.41,Profit,7,2024,Jul
+10585,23/07/2024,Customer_16,East,Furniture,Bookcases,Product_2,7,1599.01,-27.16,Loss,7,2024,Jul
+10586,24/07/2024,Customer_94,South,Office Supplies,Paper,Product_13,2,2662.03,483.51,Profit,7,2024,Jul
+10587,25/07/2024,Customer_116,East,Technology,Phones,Product_73,1,3861.89,-315.98,Loss,7,2024,Jul
+10588,26/07/2024,Customer_57,West,Office Supplies,Storage,Product_9,1,792.32,119.27,Profit,7,2024,Jul
+10589,27/07/2024,Customer_9,West,Office Supplies,Storage,Product_15,2,971.26,-87.42,Loss,7,2024,Jul
+10590,28/07/2024,Customer_12,North,Furniture,Chairs,Product_42,8,735.65,105.44,Profit,7,2024,Jul
+10591,29/07/2024,Customer_85,West,Office Supplies,Storage,Product_23,1,3803.69,-189.44,Loss,7,2024,Jul
+10592,30/07/2024,Customer_54,West,Office Supplies,Paper,Product_49,3,517.59,-47.79,Loss,7,2024,Jul
+10593,30/07/2024,Customer_63,West,Technology,Accessories,Product_83,3,1856.4,-163.29,Loss,7,2024,Jul
+10594,31/07/2024,Customer_28,South,Technology,Accessories,Product_38,6,3135.03,537.34,Profit,7,2024,Jul
+10595,01/08/2024,Customer_43,West,Technology,Phones,Product_58,1,4447.3,870.01,Profit,8,2024,Aug
+10596,02/08/2024,Customer_83,South,Furniture,Tables,Product_99,7,3637.04,663.75,Profit,8,2024,Aug
+10597,03/08/2024,Customer_97,East,Office Supplies,Storage,Product_76,8,4277.76,-275.51,Loss,8,2024,Aug
+10598,04/08/2024,Customer_76,East,Office Supplies,Paper,Product_88,8,496.68,-31.32,Loss,8,2024,Aug
+10599,05/08/2024,Customer_118,South,Technology,Laptops,Product_73,3,2354.14,624.54,Profit,8,2024,Aug
+10600,06/08/2024,Customer_27,West,Office Supplies,Paper,Product_15,3,1050.52,18.6,Profit,8,2024,Aug
+10601,07/08/2024,Customer_95,South,Technology,Phones,Product_84,2,3384.91,218.26,Profit,8,2024,Aug
+10602,08/08/2024,Customer_89,South,Technology,Accessories,Product_30,6,1634.51,-93.46,Loss,8,2024,Aug
+10603,09/08/2024,Customer_116,South,Technology,Laptops,Product_15,4,3098.23,759.85,Profit,8,2024,Aug
+10604,10/08/2024,Customer_21,West,Office Supplies,Paper,Product_5,9,858.03,166.07,Profit,8,2024,Aug
+10605,11/08/2024,Customer_91,South,Office Supplies,Binders,Product_21,7,417.2,-5.36,Loss,8,2024,Aug
+10606,12/08/2024,Customer_138,North,Technology,Laptops,Product_52,8,2711.09,487.66,Profit,8,2024,Aug
+10607,13/08/2024,Customer_55,North,Furniture,Bookcases,Product_56,5,1418.9,300.8,Profit,8,2024,Aug
+10608,14/08/2024,Customer_104,West,Technology,Phones,Product_51,2,3008.38,-28.55,Loss,8,2024,Aug
+10609,15/08/2024,Customer_125,South,Office Supplies,Storage,Product_92,8,2755,-161.7,Loss,8,2024,Aug
+10610,16/08/2024,Customer_31,West,Office Supplies,Paper,Product_89,5,1446.42,416.41,Profit,8,2024,Aug
+10611,17/08/2024,Customer_65,North,Furniture,Bookcases,Product_63,1,1247.65,369.02,Profit,8,2024,Aug
+10612,18/08/2024,Customer_99,North,Office Supplies,Paper,Product_80,6,4509.17,893.14,Profit,8,2024,Aug
+10613,19/08/2024,Customer_81,West,Office Supplies,Storage,Product_78,1,448.57,55.14,Profit,8,2024,Aug
+10614,20/08/2024,Customer_143,South,Furniture,Tables,Product_27,8,2915.3,-78.51,Loss,8,2024,Aug
+10615,21/08/2024,Customer_58,North,Furniture,Chairs,Product_23,6,1523.64,-27.88,Loss,8,2024,Aug
+10616,22/08/2024,Customer_134,South,Furniture,Tables,Product_59,4,356.76,32.19,Profit,8,2024,Aug
+10617,23/08/2024,Customer_128,West,Office Supplies,Paper,Product_15,7,1794.13,486.64,Profit,8,2024,Aug
+10618,24/08/2024,Customer_147,West,Technology,Accessories,Product_100,1,4704.71,774.92,Profit,8,2024,Aug
+10619,25/08/2024,Customer_71,East,Technology,Laptops,Product_50,1,4201.49,948.98,Profit,8,2024,Aug
+10620,26/08/2024,Customer_112,East,Furniture,Bookcases,Product_68,5,1903.51,124.24,Profit,8,2024,Aug
+10621,27/08/2024,Customer_31,East,Technology,Laptops,Product_8,2,950.16,-11.37,Loss,8,2024,Aug
+10622,28/08/2024,Customer_8,East,Technology,Accessories,Product_57,2,1459.25,36.8,Profit,8,2024,Aug
+10623,29/08/2024,Customer_117,North,Technology,Laptops,Product_39,5,3811.51,428.86,Profit,8,2024,Aug
+10624,30/08/2024,Customer_122,North,Office Supplies,Storage,Product_4,6,4489.25,732.74,Profit,8,2024,Aug
+10625,31/08/2024,Customer_122,West,Furniture,Bookcases,Product_73,8,2602.29,191.29,Profit,8,2024,Aug
+10626,01/09/2024,Customer_106,East,Furniture,Tables,Product_43,3,2950.6,88.77,Profit,9,2024,Sep
+10627,02/09/2024,Customer_35,South,Furniture,Bookcases,Product_65,5,2096.75,401.21,Profit,9,2024,Sep
+10628,03/09/2024,Customer_137,West,Office Supplies,Storage,Product_76,3,1476.46,437.23,Profit,9,2024,Sep
+10629,04/09/2024,Customer_73,East,Technology,Laptops,Product_74,9,3502.62,-181.59,Loss,9,2024,Sep
+10630,05/09/2024,Customer_30,North,Technology,Phones,Product_28,7,1268.85,29.04,Profit,9,2024,Sep
+10631,06/09/2024,Customer_58,South,Office Supplies,Binders,Product_41,9,2914.02,224.09,Profit,9,2024,Sep
+10632,06/09/2024,Customer_11,North,Furniture,Tables,Product_21,3,966.2,33.09,Profit,9,2024,Sep
+10633,07/09/2024,Customer_76,North,Office Supplies,Binders,Product_42,2,1662.09,9.65,Profit,9,2024,Sep
+10634,08/09/2024,Customer_18,East,Office Supplies,Paper,Product_59,3,1225.75,83.35,Profit,9,2024,Sep
+10635,09/09/2024,Customer_130,South,Office Supplies,Paper,Product_59,4,3951.75,100.7,Profit,9,2024,Sep
+10636,10/09/2024,Customer_63,West,Technology,Accessories,Product_12,7,2917.14,585.12,Profit,9,2024,Sep
+10637,11/09/2024,Customer_120,West,Furniture,Tables,Product_85,1,984.02,-11.11,Loss,9,2024,Sep
+10638,12/09/2024,Customer_144,South,Furniture,Tables,Product_74,5,657.73,52.63,Profit,9,2024,Sep
+10639,13/09/2024,Customer_143,West,Technology,Phones,Product_47,3,4379.04,891.72,Profit,9,2024,Sep
+10640,14/09/2024,Customer_27,East,Office Supplies,Storage,Product_29,5,1238,-20.51,Loss,9,2024,Sep
+10641,15/09/2024,Customer_100,South,Furniture,Tables,Product_45,2,1863.48,117.56,Profit,9,2024,Sep
+10642,16/09/2024,Customer_100,South,Technology,Accessories,Product_52,6,4053.69,-5.64,Loss,9,2024,Sep
+10643,17/09/2024,Customer_116,East,Technology,Phones,Product_79,6,1303.97,84.13,Profit,9,2024,Sep
+10644,18/09/2024,Customer_148,East,Furniture,Chairs,Product_75,5,2818.79,-162.82,Loss,9,2024,Sep
+10645,19/09/2024,Customer_77,South,Furniture,Tables,Product_9,2,3422.1,28.26,Profit,9,2024,Sep
+10646,20/09/2024,Customer_85,North,Office Supplies,Storage,Product_31,3,4944.42,1438.39,Profit,9,2024,Sep
+10647,21/09/2024,Customer_138,South,Technology,Accessories,Product_66,4,2444.87,361.24,Profit,9,2024,Sep
+10648,22/09/2024,Customer_129,East,Furniture,Tables,Product_85,8,312.96,22.49,Profit,9,2024,Sep
+10649,23/09/2024,Customer_92,West,Technology,Laptops,Product_65,1,2713.28,3.89,Profit,9,2024,Sep
+10650,24/09/2024,Customer_4,West,Technology,Phones,Product_19,8,3873.74,4.69,Profit,9,2024,Sep
+10651,25/09/2024,Customer_12,East,Office Supplies,Storage,Product_27,3,4899.93,830.71,Profit,9,2024,Sep
+10652,26/09/2024,Customer_30,West,Furniture,Tables,Product_38,6,3095.12,535.5,Profit,9,2024,Sep
+10653,27/09/2024,Customer_77,West,Furniture,Chairs,Product_42,1,2427.52,672.97,Profit,9,2024,Sep
+10654,28/09/2024,Customer_107,East,Technology,Phones,Product_41,9,3322.04,-50.05,Loss,9,2024,Sep
+10655,29/09/2024,Customer_76,South,Office Supplies,Paper,Product_73,9,3051.88,197,Profit,9,2024,Sep
+10656,30/09/2024,Customer_65,East,Office Supplies,Binders,Product_36,2,1441.24,-128.07,Loss,9,2024,Sep
+10657,01/10/2024,Customer_29,East,Office Supplies,Storage,Product_12,2,3240.38,720.05,Profit,10,2024,Oct
+10658,02/10/2024,Customer_146,West,Furniture,Chairs,Product_14,5,318.48,14.36,Profit,10,2024,Oct
+10659,03/10/2024,Customer_22,South,Office Supplies,Paper,Product_80,4,2151.63,-91.85,Loss,10,2024,Oct
+10660,04/10/2024,Customer_18,South,Furniture,Chairs,Product_67,4,1677.85,394.32,Profit,10,2024,Oct
+10661,05/10/2024,Customer_149,West,Technology,Phones,Product_78,4,1505.38,-19.33,Loss,10,2024,Oct
+10662,06/10/2024,Customer_87,South,Technology,Accessories,Product_61,1,403.86,70.21,Profit,10,2024,Oct
+10663,07/10/2024,Customer_54,East,Technology,Laptops,Product_44,9,845.97,-52.65,Loss,10,2024,Oct
+10664,08/10/2024,Customer_123,South,Office Supplies,Binders,Product_79,8,696.48,42.35,Profit,10,2024,Oct
+10665,09/10/2024,Customer_110,South,Technology,Phones,Product_62,3,265.44,7.72,Profit,10,2024,Oct
+10666,10/10/2024,Customer_29,South,Technology,Phones,Product_25,9,4796.63,605.8,Profit,10,2024,Oct
+10667,11/10/2024,Customer_72,East,Technology,Laptops,Product_1,9,3398.09,1004.25,Profit,10,2024,Oct
+10668,12/10/2024,Customer_16,East,Technology,Accessories,Product_20,6,4182.67,1215.98,Profit,10,2024,Oct
+10669,13/10/2024,Customer_81,South,Office Supplies,Storage,Product_29,1,4099.87,126.18,Profit,10,2024,Oct
+10670,14/10/2024,Customer_108,West,Office Supplies,Binders,Product_84,3,3534.34,162.11,Profit,10,2024,Oct
+10671,15/10/2024,Customer_102,East,Furniture,Chairs,Product_45,3,4059.66,285.7,Profit,10,2024,Oct
+10672,15/10/2024,Customer_111,North,Technology,Phones,Product_86,4,3433.77,710.79,Profit,10,2024,Oct
+10673,16/10/2024,Customer_26,East,Technology,Accessories,Product_43,3,1284.96,154.74,Profit,10,2024,Oct
+10674,17/10/2024,Customer_12,East,Furniture,Chairs,Product_95,7,612.95,-47.31,Loss,10,2024,Oct
+10675,18/10/2024,Customer_98,East,Technology,Laptops,Product_19,6,430.84,7.87,Profit,10,2024,Oct
+10676,19/10/2024,Customer_99,West,Office Supplies,Paper,Product_72,1,3073.26,495.35,Profit,10,2024,Oct
+10677,20/10/2024,Customer_61,West,Technology,Laptops,Product_25,7,4489.45,-314.91,Loss,10,2024,Oct
+10678,21/10/2024,Customer_46,North,Office Supplies,Paper,Product_88,5,2871.03,124.74,Profit,10,2024,Oct
+10679,22/10/2024,Customer_116,South,Furniture,Chairs,Product_4,9,3879.33,701.55,Profit,10,2024,Oct
+10680,23/10/2024,Customer_23,South,Technology,Phones,Product_28,6,3445.3,78.88,Profit,10,2024,Oct
+10681,24/10/2024,Customer_97,West,Technology,Accessories,Product_14,3,1859,420.71,Profit,10,2024,Oct
+10682,25/10/2024,Customer_93,North,Office Supplies,Storage,Product_79,4,3358.89,1004.64,Profit,10,2024,Oct
+10683,26/10/2024,Customer_64,South,Office Supplies,Binders,Product_38,5,2191.16,120.32,Profit,10,2024,Oct
+10684,27/10/2024,Customer_74,South,Technology,Phones,Product_57,2,4714.42,751.98,Profit,10,2024,Oct
+10685,28/10/2024,Customer_1,West,Technology,Phones,Product_53,1,733.8,181.45,Profit,10,2024,Oct
+10686,29/10/2024,Customer_1,East,Office Supplies,Binders,Product_94,4,3175.85,569.36,Profit,10,2024,Oct
+10687,30/10/2024,Customer_36,South,Office Supplies,Binders,Product_43,8,673.25,-35.96,Loss,10,2024,Oct
+10688,31/10/2024,Customer_47,East,Technology,Laptops,Product_59,3,912.13,-28.43,Loss,10,2024,Oct
+10689,01/11/2024,Customer_132,South,Technology,Phones,Product_30,7,586.95,161.9,Profit,11,2024,Nov
+10690,02/11/2024,Customer_18,South,Office Supplies,Storage,Product_53,4,3998.77,1064.93,Profit,11,2024,Nov
+10691,03/11/2024,Customer_90,North,Technology,Accessories,Product_6,7,3456.76,101.08,Profit,11,2024,Nov
+10692,04/11/2024,Customer_30,North,Office Supplies,Paper,Product_42,5,2453.69,169.46,Profit,11,2024,Nov
+10693,05/11/2024,Customer_137,South,Furniture,Tables,Product_21,7,4086.44,1145.07,Profit,11,2024,Nov
+10694,06/11/2024,Customer_117,West,Technology,Phones,Product_54,2,1545.61,-72.84,Loss,11,2024,Nov
+10695,07/11/2024,Customer_108,East,Office Supplies,Storage,Product_95,6,1108.56,92.82,Profit,11,2024,Nov
+10696,08/11/2024,Customer_98,North,Office Supplies,Storage,Product_88,1,4166.44,563.3,Profit,11,2024,Nov
+10697,09/11/2024,Customer_85,East,Office Supplies,Paper,Product_16,9,4164.48,635.43,Profit,11,2024,Nov
+10698,10/11/2024,Customer_119,North,Technology,Laptops,Product_9,3,990.22,65.4,Profit,11,2024,Nov
+10699,11/11/2024,Customer_42,North,Office Supplies,Binders,Product_96,5,4134.13,950.61,Profit,11,2024,Nov
+10700,12/11/2024,Customer_123,East,Technology,Laptops,Product_3,7,2806.39,138.98,Profit,11,2024,Nov
+10701,13/11/2024,Customer_140,East,Technology,Laptops,Product_38,6,1171.01,64.03,Profit,11,2024,Nov
+10702,14/11/2024,Customer_122,West,Furniture,Chairs,Product_47,7,2519.81,133.84,Profit,11,2024,Nov
+10703,15/11/2024,Customer_9,West,Technology,Phones,Product_78,3,323.89,39.29,Profit,11,2024,Nov
+10704,16/11/2024,Customer_22,West,Furniture,Chairs,Product_44,6,433.74,-26.37,Loss,11,2024,Nov
+10705,17/11/2024,Customer_113,North,Furniture,Tables,Product_50,8,4740.66,1122.9,Profit,11,2024,Nov
+10706,18/11/2024,Customer_121,East,Furniture,Chairs,Product_43,9,4023.13,815.5,Profit,11,2024,Nov
+10707,19/11/2024,Customer_59,West,Office Supplies,Storage,Product_63,2,3698.17,-300.33,Loss,11,2024,Nov
+10708,20/11/2024,Customer_68,South,Furniture,Bookcases,Product_98,9,1789.5,369.33,Profit,11,2024,Nov
+10709,21/11/2024,Customer_94,North,Technology,Laptops,Product_13,7,3076.93,589.12,Profit,11,2024,Nov
+10710,22/11/2024,Customer_66,South,Furniture,Chairs,Product_45,2,444.68,65.37,Profit,11,2024,Nov
+10711,22/11/2024,Customer_111,North,Office Supplies,Storage,Product_55,2,4627.68,-328.13,Loss,11,2024,Nov
+10712,23/11/2024,Customer_45,West,Technology,Accessories,Product_88,6,4964.07,-18.52,Loss,11,2024,Nov
+10713,24/11/2024,Customer_19,South,Furniture,Chairs,Product_76,7,2166.43,631.06,Profit,11,2024,Nov
+10714,25/11/2024,Customer_126,North,Technology,Accessories,Product_37,4,1986.18,216,Profit,11,2024,Nov
+10715,26/11/2024,Customer_77,South,Office Supplies,Storage,Product_87,6,871.94,57.83,Profit,11,2024,Nov
+10716,27/11/2024,Customer_85,South,Office Supplies,Paper,Product_85,8,849.04,144.49,Profit,11,2024,Nov
+10717,28/11/2024,Customer_107,East,Furniture,Chairs,Product_96,7,1199.91,50.61,Profit,11,2024,Nov
+10718,29/11/2024,Customer_149,North,Office Supplies,Binders,Product_23,1,3050.15,397.24,Profit,11,2024,Nov
+10719,30/11/2024,Customer_135,South,Technology,Phones,Product_48,8,1278.09,-92.46,Loss,11,2024,Nov
+10720,01/12/2024,Customer_31,North,Technology,Laptops,Product_90,9,1786.69,353.58,Profit,12,2024,Dec
+10721,02/12/2024,Customer_117,West,Furniture,Chairs,Product_17,6,2314.59,62.31,Profit,12,2024,Dec
+10722,03/12/2024,Customer_75,North,Furniture,Tables,Product_38,6,1583.29,-154.24,Loss,12,2024,Dec
+10723,04/12/2024,Customer_117,East,Office Supplies,Binders,Product_97,3,1729.71,-100.55,Loss,12,2024,Dec
+10724,05/12/2024,Customer_35,South,Technology,Laptops,Product_1,8,3629.19,162.08,Profit,12,2024,Dec
+10725,06/12/2024,Customer_89,West,Furniture,Chairs,Product_98,2,2573.7,-132.09,Loss,12,2024,Dec
+10726,07/12/2024,Customer_73,North,Furniture,Bookcases,Product_42,6,4080.3,590.25,Profit,12,2024,Dec
+10727,08/12/2024,Customer_146,South,Technology,Phones,Product_89,7,1490.23,-30.61,Loss,12,2024,Dec
+10728,09/12/2024,Customer_48,East,Furniture,Chairs,Product_39,9,3022.36,213.38,Profit,12,2024,Dec
+10729,10/12/2024,Customer_88,West,Technology,Laptops,Product_73,2,3908.82,726.88,Profit,12,2024,Dec
+10730,11/12/2024,Customer_132,North,Technology,Accessories,Product_16,9,2059.77,505.45,Profit,12,2024,Dec
+10731,12/12/2024,Customer_20,East,Technology,Accessories,Product_18,5,2875.54,525.67,Profit,12,2024,Dec
+10732,13/12/2024,Customer_8,East,Technology,Laptops,Product_63,9,4117.18,-380.52,Loss,12,2024,Dec
+10733,14/12/2024,Customer_42,North,Office Supplies,Binders,Product_36,5,860.62,-85.74,Loss,12,2024,Dec
+10734,15/12/2024,Customer_130,South,Furniture,Chairs,Product_56,4,1347.52,273.84,Profit,12,2024,Dec
+10735,16/12/2024,Customer_89,East,Technology,Accessories,Product_50,7,4887.49,773.4,Profit,12,2024,Dec
+10736,17/12/2024,Customer_106,East,Technology,Phones,Product_70,7,1075.8,307.77,Profit,12,2024,Dec
+10737,18/12/2024,Customer_69,East,Technology,Laptops,Product_86,4,906.69,-15.75,Loss,12,2024,Dec
+10738,19/12/2024,Customer_105,West,Technology,Accessories,Product_15,8,2712.35,728.55,Profit,12,2024,Dec
+10739,20/12/2024,Customer_102,West,Furniture,Bookcases,Product_7,3,3872.93,-165.51,Loss,12,2024,Dec
+10740,21/12/2024,Customer_72,South,Office Supplies,Storage,Product_92,6,3982.26,1040.56,Profit,12,2024,Dec
+10741,22/12/2024,Customer_10,South,Technology,Laptops,Product_36,7,2820.43,762.88,Profit,12,2024,Dec
+10742,23/12/2024,Customer_81,South,Furniture,Tables,Product_24,9,3513.55,976.8,Profit,12,2024,Dec
+10743,24/12/2024,Customer_75,South,Technology,Laptops,Product_61,3,1369.14,30.69,Profit,12,2024,Dec
+10744,25/12/2024,Customer_103,South,Office Supplies,Storage,Product_59,8,4771.46,150.44,Profit,12,2024,Dec
+10745,26/12/2024,Customer_56,South,Technology,Laptops,Product_68,1,4320.83,-204.48,Loss,12,2024,Dec
+10746,27/12/2024,Customer_27,North,Technology,Accessories,Product_91,7,3264.08,74.61,Profit,12,2024,Dec
+10747,28/12/2024,Customer_63,West,Office Supplies,Storage,Product_37,5,2040.31,-66.69,Loss,12,2024,Dec
+10748,29/12/2024,Customer_48,West,Furniture,Bookcases,Product_3,5,3100.7,261.57,Profit,12,2024,Dec
+10749,30/12/2024,Customer_124,West,Technology,Laptops,Product_23,1,2130.67,186.47,Profit,12,2024,Dec
+10750,31/12/2024,Customer_27,East,Office Supplies,Paper,Product_50,6,1670.24,50.85,Profit,12,2024,Dec
