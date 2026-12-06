@@ -1,7 +1,7 @@
 # Sales Performance & Profit Analysis
 ### Author
 
-**Ashish Jadhav**<br>
+**Om Jagtap**<br>
 Aspiring Data Analyst<br>
 Skills: Python | SQL | Power BI | Statistics | Data Visualization
 
